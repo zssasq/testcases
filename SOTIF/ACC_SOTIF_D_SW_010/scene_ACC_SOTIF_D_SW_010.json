@@ -1,0 +1,84 @@
+{
+    "scenario_info": {
+        "caseID": "ACC_SOTIF_D_SW_010",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 60,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "1",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/home/stit21/ws/scenario-editor/odr/changqingToll.xodr",
+        "navi_route": "changqingToll_hancai"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 8.33,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "ACC",
+            "cruise_speed_mps": 8.33,
+            "position": {
+                "initialX": "-14.575",
+                "initialY": "1713.395",
+                "initialZ": "0",
+                "initialYaw": "-1.549"
+            }
+        },
+        {
+            "name": "car1",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 8.33,
+            "position": {
+                "initialX": "-13.84",
+                "initialY": "1678.40",
+                "initialZ": "-0.04",
+                "initialYaw": "4.73"
+            }
+        },
+        {
+            "name": "car2",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 8.33,
+            "position": {
+                "initialX": "-11.10",
+                "initialY": "1728.47",
+                "initialZ": "0.02",
+                "initialYaw": "4.73"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "car1",
+            "mode": "SpeedChangeWithRate",
+            "action_details": {
+                "action_type": "SpeedChangeWithRate",
+                "action_template": "speed_change_with_rate.j2",
+                "parameters": {
+                    "acceleration": "3",
+                    "target_speed": "0"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 20,
+                    "rule": "greaterThan"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

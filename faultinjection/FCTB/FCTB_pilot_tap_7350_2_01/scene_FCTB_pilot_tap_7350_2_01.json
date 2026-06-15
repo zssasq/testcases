@@ -1,0 +1,69 @@
+{
+    "scenario_info": {
+        "caseID": "FCTB_pilot_tap_7350_2_01",
+        "caseName": "FCTB_pilot_tap_7350_2_01",
+        "caseDescription": "pilot_tap+感知gop目标物信息时间戳异常",
+        "author": "HIL",
+        "default_running_time": 30,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "1",
+        "map_init_utm_x": -12.25,
+        "map_init_utm_y": 333.803,
+        "map_init_zone": 49,
+        "map_file": "/home/SENSETIME/yaowensong.vendor/ws/scenario-editor-dev/odr/junction_1016.xodr",
+        "navi_route": "changqingToll_hancai"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 1.11,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HumanDriving",
+            "cruise_speed_mps": 0.0,
+            "position": {
+                "initialX": "-67.899",
+                "initialY": "-15.75",
+                "initialZ": "0",
+                "initialYaw": "0"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "ego",
+            "mode": "FaultInjectionAction",
+            "action_details": {
+                "action_type": "FaultInjectionAction",
+                "action_template": null,
+                "parameters": {
+                    "Alarm_Id": "7350",
+                    "Alarm_Object": "2",
+                    "Alarm_Status": "1.0"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "RSCLTrigger",
+                "trigger_template": null,
+                "parameters": {
+                    "signals_group": [
+                        {
+                            "topic_name": "/tap/as_debug",
+                            "signal_name": "asInfo.ctsFront.brakeState",
+                            "signal_value": "active",
+                            "delay": 0.0,
+                            "rule": "equalTo",
+                            "logic_to_next": null
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

@@ -1,0 +1,109 @@
+{
+    "scenario_info": {
+        "caseID": "ESA_ECUFault_40_20_01",
+        "caseName": "ESA_ECUFault_40_20_01",
+        "caseDescription": "1.白天\n2.自车车速51kph\n3.目标车在自车前方100m处，车速为0kph\n4.驾驶员在FCW激活1s(TBD)之后开始向左转向，转向不足以避免与目标碰撞 （SteeringTorqueValue>2.2）\n",
+        "author": "HIL",
+        "default_running_time": 30,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "1",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/home/SENSETIME/shaoyi.vendor/ws/fangzhen/scenario-editor-dev/odr/changqingToll.xodr",
+        "navi_route": "changqingToll_hancai"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 14.17,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HumanDriving",
+            "cruise_speed_mps": 0.0,
+            "position": {
+                "initialX": "-10.79",
+                "initialY": "1713.52",
+                "initialZ": "0",
+                "initialYaw": "-1.549"
+            }
+        },
+        {
+            "name": "car",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 0.0,
+            "position": {
+                "initialX": "-4.46",
+                "initialY": "1413.59",
+                "initialZ": "0.04",
+                "initialYaw": "4.73"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "action_template": null,
+                "parameters": {
+                    "signal_name": "panel_steering",
+                    "signal_value": "30100",
+                    "duration": "0.5"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "DefinitionTrigger",
+                "trigger_template": null,
+                "parameters": {
+                    "signals_group": [
+                        {
+                            "signal_name": "HAD_CAMERA_FCWSt",
+                            "signal_value": "6",
+                            "delay": 0.3,
+                            "rule": "equalTo",
+                            "logic_to_next": null
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "owner": "ego",
+            "mode": "FaultInjectionAction",
+            "action_details": {
+                "action_type": "FaultInjectionAction",
+                "action_template": null,
+                "parameters": {
+                    "Alarm_Id": "40",
+                    "Alarm_Object": "20",
+                    "Alarm_Status": "1.0"
+                }
+            },
+       "trigger_details": {
+                "trigger_type": "RSCLTrigger",
+                "trigger_template": null,
+                "parameters": {
+                    "signals_group": [
+                        {
+                            "topic_name": "/mcu/control_platform/udp",
+                            "signal_name": "CA_Data.AES_ESA.AES_ESA_Mode",
+                            "signal_value": "5",
+                            "delay": 0.0,
+                            "rule": "equalTo",
+                            "logic_to_next": null
+                        }
+                    ]
+                }
+            }        
+        }
+    ],
+    "evaluation_rule": []
+}

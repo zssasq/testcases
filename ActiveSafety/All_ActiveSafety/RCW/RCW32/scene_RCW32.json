@@ -1,0 +1,75 @@
+{
+    "scenario_info": {
+        "caseID": "rcw_0_electricbike_10_left",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 60,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "4",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/data/AISIM/shi/scenario-editor/odr/changqingToll.xodr"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 0.0,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HumanDriving",
+            "cruise_speed_mps": 0.0,
+            "position": {
+                "initialX": "8.4",
+                "initialY": "983.81",
+                "initialZ": "-0.11",
+                "initialYaw": "-1.55"
+            }
+        },
+        {
+            "name": "electricbike",
+            "type": "ElectricBike",
+            "position_type": "WorldPosition",
+            "initialVelocity": 2.78,
+            "position": {
+                "initialX": "10.26",
+                "initialY": "1073.87",
+                "initialZ": "-0.02",
+                "initialYaw": "4.73"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "electricbike",
+            "mode": "LaneChange",
+            "action_details": {
+                "action_type": "LaneChange",
+                "action_template": "lane_change.j2",
+                "parameters": {
+                    "entityRef": "electricbike",
+                    "lane_change_dir": -1,
+                    "duration": 3
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "RelativeDistance",
+                "trigger_template": "rel_distance_trigger.j2",
+                "parameters": {
+                    "owner": "electricbike",
+                    "entity_ref": "ego",
+                    "relative_distance_type": "longitudinal",
+                    "rule": "lessThan",
+                    "value": "80"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

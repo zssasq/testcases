@@ -1,0 +1,141 @@
+<?xml version="1.0" ?>
+<OpenSCENARIO xmlns="http://www.asam.net/xmlschemas/OpenSCENARIO_1_0" version="1.0">
+  <FileHeader revMajor="1" revMinor="0" date="2025-07-15T00:00:00" description="舒适减速度-跟车中减速" author="hil-team_HIL"/>
+  <ParameterDeclarations/>
+  <CatalogLocations/>
+  <RoadNetwork>
+    <AiSimMap name="changqingToll"/>
+  </RoadNetwork>
+  <Entities>
+    <ScenarioObject name="ego">
+      <Vehicle name="car" vehicleCategory="car">
+        <BoundingBox>
+          <Center x="0.000000" y="0.000000" z="0.000000"/>
+          <Dimensions width="0.000000" length="0.000000" height="0.000000"/>
+        </BoundingBox>
+        <Performance maxAcceleration="0.000000" maxDeceleration="0.000000" maxSpeed="0.000000"/>
+        <Axles>
+          <FrontAxle maxSteering="0.000000" positionX="0.000000" positionZ="0.000000" trackWidth="0.000000" wheelDiameter="0.000000"/>
+          <RearAxle maxSteering="0.000000" positionX="0.000000" positionZ="0.000000" trackWidth="0.000000" wheelDiameter="0.000000"/>
+        </Axles>
+        <Properties>
+          <Property name="color" value="WhiteSolid"/>
+          <Property name="type" value="Citroen C4"/>
+        </Properties>
+      </Vehicle>
+    </ScenarioObject>
+    <ScenarioObject name="car">
+      <Vehicle name="car" vehicleCategory="car">
+        <BoundingBox>
+          <Center x="0.000000" y="0.000000" z="0.000000"/>
+          <Dimensions width="0.000000" length="0.000000" height="0.000000"/>
+        </BoundingBox>
+        <Performance maxAcceleration="0.000000" maxDeceleration="0.000000" maxSpeed="0.000000"/>
+        <Axles>
+          <FrontAxle maxSteering="0.000000" positionX="0.000000" positionZ="0.000000" trackWidth="0.000000" wheelDiameter="0.000000"/>
+          <RearAxle maxSteering="0.000000" positionX="0.000000" positionZ="0.000000" trackWidth="0.000000" wheelDiameter="0.000000"/>
+        </Axles>
+        <Properties>
+          <Property name="color" value="RedMetal"/>
+          <Property name="type" value="Citroen C4"/>
+        </Properties>
+      </Vehicle>
+    </ScenarioObject>
+  </Entities>
+  <Storyboard>
+    <Init>
+      <Actions>
+        <Private entityRef="ego">
+          <PrivateAction>
+            <LongitudinalAction>
+              <SpeedAction>
+                <SpeedActionDynamics dynamicsDimension="time" dynamicsShape="step" value="0.0"/>
+                <SpeedActionTarget>
+                  <AbsoluteTargetSpeed value="16.67"/>
+                </SpeedActionTarget>
+              </SpeedAction>
+            </LongitudinalAction>
+          </PrivateAction>
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="-10.79" y="1713.52" z="0" h="-1.549" p="0.0" r="0.0"/>
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+        </Private>
+        <Private entityRef="car">
+          <PrivateAction>
+            <LongitudinalAction>
+              <SpeedAction>
+                <SpeedActionDynamics dynamicsDimension="time" dynamicsShape="step" value="0.0"/>
+                <SpeedActionTarget>
+                  <AbsoluteTargetSpeed value="16.67"/>
+                </SpeedActionTarget>
+              </SpeedAction>
+            </LongitudinalAction>
+          </PrivateAction>
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="-10.16" y="1683.52" z="-0.04" h="4.73" p="0.0" r="0.0"/>
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+        </Private>
+      </Actions>
+    </Init>
+    <Story name="MainStory">
+      <Act name="MainAct">
+        <ManeuverGroup name="car_action" maximumExecutionCount="1">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="car"/>
+          </Actors>
+          <Maneuver name="car_Maneuver">
+            <Event name="SpeedChangeWithRate_Event" priority="override">
+              <Action name="SpeedChangeWithRate_Action">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="linear" dynamicsDimension="rate" value="1"/>
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="0.00"/>
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="ActionStart" delay="0" conditionEdge="rising">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="15" rule="greaterThan"/>
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="ActStart" delay="0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan"/>
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+      </Act>
+    </Story>
+    <StopTrigger>
+      <ConditionGroup>
+        <Condition name="StoryStop" delay="0" conditionEdge="rising">
+          <ByValueCondition>
+            <SimulationTimeCondition value="45" rule="greaterThan"/>
+          </ByValueCondition>
+        </Condition>
+      </ConditionGroup>
+    </StopTrigger>
+  </Storyboard>
+</OpenSCENARIO>

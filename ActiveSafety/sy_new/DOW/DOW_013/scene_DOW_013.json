@@ -1,0 +1,108 @@
+{
+    "scenario_info": {
+        "caseID": "DOW_013",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 60,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "1",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/home/SENSETIME/shaoyi.vendor/ws/fangzhen/scenario-editor-dev/odr/changqingToll.xodr",
+        "navi_route": "changqingToll_hancai"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 0.0,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HumanDriving",
+            "cruise_speed_mps": 0.0,
+            "position": {
+                "initialX": "-10.79",
+                "initialY": "1713.52",
+                "initialZ": "0",
+                "initialYaw": "-1.549"
+            }
+        },
+        {
+            "name": "car1",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 8.33,
+            "position": {
+                "initialX": "-7.64",
+                "initialY": "1743.59",
+                "initialZ": "0.05",
+                "initialYaw": "4.73"
+            }
+        },
+        {
+            "name": "car2",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 8.33,
+            "position": {
+                "initialX": "-15.20",
+                "initialY": "1743.44",
+                "initialZ": "0.05",
+                "initialYaw": "4.73"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "car1",
+            "mode": "LaneOffset1",
+            "action_details": {
+                "action_type": "LaneOffset1",
+                "action_template": "lane_offset1.j2",
+                "parameters": {
+                    "continuous": "false",
+                    "dynamicsShape": "linear",
+                    "maxLateralAcc": 3.5,
+                    "offset": "0.3"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 1,
+                    "rule": "greaterThan"
+                }
+            }
+        },
+        {
+            "owner": "car2",
+            "mode": "LaneOffset1",
+            "action_details": {
+                "action_type": "LaneOffset1",
+                "action_template": "lane_offset1.j2",
+                "parameters": {
+                    "continuous": "false",
+                    "dynamicsShape": "linear",
+                    "maxLateralAcc": 3.5,
+                    "offset": "0.5"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 1,
+                    "rule": "greaterThan"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

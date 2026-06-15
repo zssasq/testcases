@@ -1,0 +1,259 @@
+<?xml version="1.0"?>
+<OpenSCENARIO>
+  <FileHeader revMajor="0" revMinor="9" date="2020-02-20" description="CARLA:PedestrianCatalog" author="Anja Sheppard"/>
+  <Catalog name="PedestrianCatalog">
+    <Pedestrian model="walker.pedestrian.0001" mass="70.0" name="PedestrianAdult" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+
+    <Pedestrian model="walker.pedestrian.0012" mass="0.0" name="PedestrianChild" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+
+    <Pedestrian model="walker.pedestrian.0003" mass="0.0" name="Pedestrian3" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="1.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0004" mass="0.0" name="Pedestrian4" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0005" mass="0.0" name="Pedestrian5" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0006" mass="0.0" name="Pedestrian6" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- <Pedestrian model="walker.pedestrian.0007" mass="0.0" name="Pedestrian7" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0008" mass="0.0" name="Pedestrian8" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0009" mass="0.0" name="Pedestrian9" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0010" mass="0.0" name="Pedestrian10" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0011" mass="0.0" name="Pedestrian11" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0012" mass="0.0" name="Pedestrian12" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0013" mass="0.0" name="Pedestrian13" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0014" mass="0.0" name="Pedestrian14" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0015" mass="0.0" name="Pedestrian15" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0016" mass="0.0" name="Pedestrian16" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0017" mass="0.0" name="Pedestrian17" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0018" mass="0.0" name="Pedestrian18" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0019" mass="0.0" name="Pedestrian19" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0020" mass="0.0" name="Pedestrian20" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0021" mass="0.0" name="Pedestrian21" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0022" mass="0.0" name="Pedestrian22" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0023" mass="0.0" name="Pedestrian23" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0024" mass="0.0" name="Pedestrian24" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0025" mass="0.0" name="Pedestrian25" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0026" mass="0.0" name="Pedestrian26" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0027" mass="0.0" name="Pedestrian27" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0028" mass="0.0" name="Pedestrian28" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0029" mass="0.0" name="Pedestrian29" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian>
+    
+    <Pedestrian model="walker.pedestrian.0030" mass="0.0" name="Pedestrian30" pedestrianCategory="pedestrian">
+      <BoundingBox>
+        <Center x="0.0" y="0.0" z="0.0"/>
+        <Dimensions width="0.0" length="0.0" height="0.0"/>
+      </BoundingBox>
+      <Properties/>
+    </Pedestrian> -->
+  </Catalog>
+</OpenSCENARIO>

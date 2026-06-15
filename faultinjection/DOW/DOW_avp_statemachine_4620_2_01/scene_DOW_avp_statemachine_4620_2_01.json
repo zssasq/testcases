@@ -1,0 +1,97 @@
+{
+    "scenario_info": {
+        "caseID": "DOW_avp_statemachine_4620_2_01",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 30,
+        "engine": "AISIM",
+        "name": "FCTA_DOW_avp_statemachine_4620_2_01",
+        "description": " [功能表现: 不响应]"
+    },
+    "map_config": {
+        "map_id": "3",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/home/stit21/ws/scenario-editor/odr/changqingToll.xodr",
+        "navi_route": "changqingToll_hancai"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 0.0,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HumanDriving",
+            "cruise_speed_mps": 0.0,
+            "position": {
+                "initialX": "-10.79",
+                "initialY": "1713.52",
+                "initialZ": "0",
+                "initialYaw": "-1.549"
+            }
+        },
+        {
+            "name": "car",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 8.33,
+            "position": {
+                "initialX": "-10.13",
+                "initialY": "1863.57",
+                "initialZ": "0.06",
+                "initialYaw": "4.73"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "car",
+            "mode": "LaneOffset1",
+            "action_details": {
+                "action_type": "LaneOffset1",
+                "action_template": "lane_offset1.j2",
+                "parameters": {
+                    "continuous": "false",
+                    "dynamicsShape": "linear",
+                    "maxLateralAcc": 3.5,
+                    "offset": "-0.5"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 1,
+                    "rule": "greaterThan"
+                }
+            }
+        },
+        {
+            "owner": "ego",
+            "mode": "FaultInjectionAction",
+            "action_details": {
+                "action_type": "FaultInjectionAction",
+                "action_template": null,
+                "parameters": {
+                    "Alarm_Id": "4620",
+                    "Alarm_Object": "2",
+                    "Alarm_Status": "1.0"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 1,
+                    "rule": "greaterThan"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

@@ -1,0 +1,82 @@
+{
+    "scenario_info": {
+        "caseID": "ACC_013",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 50,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "6",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/home/stit21/ws/scenario-editor/odr/junction_with_s_turn1124.xodr",
+        "navi_route": "changqingToll_hancai"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 27.78,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "ACC",
+            "cruise_speed_mps": 27.78,
+            "position": {
+                "initialX": "2117.058",
+                "initialY": "-678.051",
+                "initialZ": "0",
+                "initialYaw": "-0.57"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "action_template": null,
+                "parameters": {
+                    "signal_name": "SCC_LeftSteerWheelSwReq",
+                    "signal_value": "9",
+                    "duration": "0.5"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 15,
+                    "rule": "greaterThan"
+                }
+            }
+        },
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "action_template": null,
+                "parameters": {
+                    "signal_name": "SCC_LeftSteerWheelSwReq",
+                    "signal_value": "9",
+                    "duration": "1.1"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 20,
+                    "rule": "greaterThan"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

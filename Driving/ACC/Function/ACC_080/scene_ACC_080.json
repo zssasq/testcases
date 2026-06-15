@@ -1,0 +1,38 @@
+{
+    "scenario_info": {
+        "caseID": "ACC_080",
+        "caseName": "",
+        "caseDescription": "速度≤10开启ACC",
+        "author": "HIL",
+        "default_running_time": 45,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "1",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/home/stit21/ws/scenario-editor/odr/curve_roads.xodr"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 19.44,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "ACC",
+            "cruise_speed_mps": 19.44,
+            "position": {
+                "initialX": "-10.79",
+                "initialY": "1713.52",
+                "initialZ": "0",
+                "initialYaw": "-1.549"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [],
+    "evaluation_rule": []
+}

@@ -1,0 +1,155 @@
+{
+    "scenario_info": {
+        "caseID": "HNOP_StopGo01",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 60,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "1",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/home/stit21/ws/scenario-editor/odr/changqingToll.xodr"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 13.89,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HNOP",
+            "cruise_speed_mps": 13.89,
+            "position": {
+                "initialX": "-10.79",
+                "initialY": "1713.52",
+                "initialZ": "0",
+                "initialYaw": "-1.549"
+            }
+        },
+        {
+            "name": "car",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 8.33,
+            "position": {
+                "initialX": "-8.67",
+                "initialY": "1613.54",
+                "initialZ": "0",
+                "initialYaw": "4.73"
+            }
+        },
+        {
+            "name": "inhibit_left",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 8.33,
+            "position": {
+                "initialX": "-4.98",
+                "initialY": "1617.62",
+                "initialZ": "0",
+                "initialYaw": "4.73"
+            }
+        },
+        {
+            "name": "inhibit_right",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 8.33,
+            "position": {
+                "initialX": "-12.54",
+                "initialY": "1617.45",
+                "initialZ": "0",
+                "initialYaw": "4.73"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "car",
+            "mode": "SpeedChangeWithRate",
+            "action_details": {
+                "action_type": "SpeedChangeWithRate",
+                "action_template": "speed_change_with_rate.j2",
+                "parameters": {
+                    "acceleration": "2",
+                    "target_speed": "0"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 10,
+                    "rule": "greaterThan"
+                }
+            }
+        },
+        {
+            "owner": "car",
+            "mode": "SpeedChangeWithRate",
+            "action_details": {
+                "action_type": "SpeedChangeWithRate",
+                "action_template": "speed_change_with_rate.j2",
+                "parameters": {
+                    "acceleration": "2",
+                    "target_speed": "60"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 25,
+                    "rule": "greaterThan"
+                }
+            }
+        },
+        {
+            "owner": "inhibit_left",
+            "mode": "SpeedChangeWithRate",
+            "action_details": {
+                "action_type": "SpeedChangeWithRate",
+                "action_template": "speed_change_with_rate.j2",
+                "parameters": {
+                    "acceleration": "2",
+                    "target_speed": "0"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 10,
+                    "rule": "greaterThan"
+                }
+            }
+        },
+        {
+            "owner": "inhibit_right",
+            "mode": "SpeedChangeWithRate",
+            "action_details": {
+                "action_type": "SpeedChangeWithRate",
+                "action_template": "speed_change_with_rate.j2",
+                "parameters": {
+                    "acceleration": "2",
+                    "target_speed": "0"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 10,
+                    "rule": "greaterThan"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

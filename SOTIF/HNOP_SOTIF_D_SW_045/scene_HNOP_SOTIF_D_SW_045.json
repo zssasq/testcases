@@ -1,0 +1,76 @@
+{
+    "scenario_info": {
+        "caseID": "HNOP_SOTIF_D_SW_045",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 60,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "1",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/home/stit21/ws/scenario-editor/odr/changqingToll.xodr",
+        "navi_route": "changqingToll_hancai"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 8.33,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HNOP",
+            "cruise_speed_mps": 8.33,
+            "position": {
+                "initialX": "-10.79",
+                "initialY": "1713.52",
+                "initialZ": "0",
+                "initialYaw": "-1.549"
+            }
+        },
+        {
+            "name": "car1",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 5.56,
+            "position": {
+                "initialX": "-4.90",
+                "initialY": "1613.62",
+                "initialZ": "-0.01",
+                "initialYaw": "4.73"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "car1",
+            "mode": "LaneChange",
+            "action_details": {
+                "action_type": "LaneChange",
+                "action_template": "lane_change.j2",
+                "parameters": {
+                    "entityRef": "car1",
+                    "lane_change_dir": -1,
+                    "duration": 2
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "RelativeDistance",
+                "trigger_template": "rel_distance_trigger.j2",
+                "parameters": {
+                    "owner": "car1",
+                    "entity_ref": "ego",
+                    "relative_distance_type": "longitudinal",
+                    "rule": "lessThan",
+                    "value": "20"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

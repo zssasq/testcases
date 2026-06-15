@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OpenSCENARIO>
+	<FileHeader author="" date="2025-08-08T13:35:40" description="" revMajor="0" revMinor="0"/>
+	<ParameterDeclarations/>
+	<CatalogLocations/>
+	<RoadNetwork>
+		<AiSimMap name="junction_1016"/>
+	</RoadNetwork>
+	<Entities>
+		<ScenarioObject name="ego">
+			<Vehicle name="car" vehicleCategory="car">
+				<BoundingBox>
+					<Center x="0.000000" y="0.000000" z="0.000000"/>
+					<Dimensions width="0.000000" length="0.000000" height="0.000000"/>
+				</BoundingBox>
+				<Performance maxAcceleration="0.000000" maxDeceleration="0.000000" maxSpeed="0.000000"/>
+				<Axles>
+					<FrontAxle maxSteering="0.000000" positionX="0.000000" positionZ="0.000000" trackWidth="0.000000" wheelDiameter="0.000000"/>
+					<RearAxle maxSteering="0.000000" positionX="0.000000" positionZ="0.000000" trackWidth="0.000000" wheelDiameter="0.000000"/>
+				</Axles>
+				<Properties>
+					<Property name="color" value="WhiteSolid"/>
+					<Property name="type" value="Citroen C4"/>
+				</Properties>
+			</Vehicle>
+		</ScenarioObject>
+		<ScenarioObject name="exo">
+			<Vehicle name="car" vehicleCategory="car">
+				<BoundingBox>
+					<Center x="0.000000" y="0.000000" z="0.000000"/>
+					<Dimensions width="0.000000" length="0.000000" height="0.000000"/>
+				</BoundingBox>
+				<Performance maxAcceleration="0.000000" maxDeceleration="0.000000" maxSpeed="0.000000"/>
+				<Axles>
+					<FrontAxle maxSteering="0.000000" positionX="0.000000" positionZ="0.000000" trackWidth="0.000000" wheelDiameter="0.000000"/>
+					<RearAxle maxSteering="0.000000" positionX="0.000000" positionZ="0.000000" trackWidth="0.000000" wheelDiameter="0.000000"/>
+				</Axles>
+				<Properties>
+					<Property name="color" value="RedMetal"/>
+					<Property name="type" value="Citroen C4"/>
+				</Properties>
+			</Vehicle>
+		</ScenarioObject>
+	</Entities>
+	<Storyboard>
+		<Init>
+			<Actions>
+				<Private entityRef="ego">
+					<PrivateAction>
+						<LongitudinalAction>
+							<SpeedAction>
+								<SpeedActionDynamics dynamicsDimension="time" dynamicsShape="linear" value="0.000000"/>
+								<SpeedActionTarget>
+									<AbsoluteTargetSpeed value="12.5"/>
+								</SpeedActionTarget>
+							</SpeedAction>
+						</LongitudinalAction>
+					</PrivateAction>
+					<PrivateAction>
+						<TeleportAction>
+							<Position>
+								<WorldPosition x="-8.749000" y="235.100281" z="-0.000000" h="-1.570796" p="0.000000" r="0.000000"/>
+							</Position>
+						</TeleportAction>
+					</PrivateAction>
+				</Private>
+				<Private entityRef="exo">
+					<PrivateAction>
+						<LongitudinalAction>
+							<SpeedAction>
+								<SpeedActionDynamics dynamicsDimension="time" dynamicsShape="linear" value="0.000000"/>
+								<SpeedActionTarget>
+									<AbsoluteTargetSpeed value="0.000000"/>
+								</SpeedActionTarget>
+							</SpeedAction>
+						</LongitudinalAction>
+					</PrivateAction>
+					<PrivateAction>
+						<TeleportAction>
+							<Position>
+								<WorldPosition x="-7.749000" y="85.100000" z="-0.000000" h="-1.570796" p="0.000000" r="0.000000"/>
+							</Position>
+						</TeleportAction>
+					</PrivateAction>
+				</Private>
+			</Actions>
+		</Init>
+		<StopTrigger/>
+	</Storyboard>
+</OpenSCENARIO>
+

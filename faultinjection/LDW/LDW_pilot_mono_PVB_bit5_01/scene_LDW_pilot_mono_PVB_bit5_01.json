@@ -1,0 +1,113 @@
+{
+    "scenario_info": {
+        "caseID": "LDW_pilot_mono_PVB_bit5_01",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 40,
+        "engine": "AISIM",
+        "name": "FCTA_LDW_pilot_mono_PVB_bit5_01",
+        "description": " [功能表现: 不响应]"
+    },
+    "map_config": {
+        "map_id": "1",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/home/SENSETIME/shaoyi.vendor/ws/fangzhen/scenario-editor-dev/odr/changqingToll.xodr",
+        "navi_route": "changqingToll_hancai"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 16.67,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HumanDriving",
+            "cruise_speed_mps": 0.0,
+            "position": {
+                "initialX": "-10.79",
+                "initialY": "1713.52",
+                "initialZ": "0",
+                "initialYaw": "-1.549"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "action_template": null,
+                "parameters": {
+                    "signal_name": "panel_steering",
+                    "signal_value": "1.5",
+                    "duration": "8.0"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 15,
+                    "rule": "greaterThan"
+                }
+            }
+        },
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "action_template": null,
+                "parameters": {
+                    "signal_name": "CWB_TurnSwReq",
+                    "signal_value": "1",
+                    "duration": "5.0"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "RSCLTrigger",
+                "trigger_template": null,
+                "parameters": {
+                    "signals_group": [
+                        {
+                            "topic_name": "/mcu/control_platform/udp",
+                            "signal_name": "CA_Data.LSS_LDW.LAT_LDW_Dev.LAT_LDW_IS_Lft_Warning",
+                            "signal_value": "1",
+                            "delay": 0.0,
+                            "rule": "equalTo",
+                            "logic_to_next": null
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "owner": "ego",
+            "mode": "FaultInjectionAction",
+            "action_details": {
+                "action_type": "FaultInjectionAction",
+                "action_template": null,
+                "parameters": {
+                    "Alarm_Id": "2310",
+                    "Alarm_Object": "2",
+                    "Alarm_Status": "1.0"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 1,
+                    "rule": "greaterThan"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

@@ -1,0 +1,51 @@
+{
+    "scenario_info": {
+        "caseID": "HNOP_SOTIF_D_SW_008",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 60,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "1",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/home/stit21/ws/scenario-editor/odr/changqingToll.xodr",
+        "navi_route": "changqingToll_exist_ramp"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 8.33,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HNOP",
+            "cruise_speed_mps": 8.33,
+            "position": {
+                "initialX": "2.852",
+                "initialY": "1066.255",
+                "initialZ": "0",
+                "initialYaw": "-1.549"
+            }
+        },
+        {
+            "name": "car1",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 9.72,
+            "position": {
+                "initialX": "-1.25",
+                "initialY": "1081.17",
+                "initialZ": "0.02",
+                "initialYaw": "4.73"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [],
+    "evaluation_rule": []
+}

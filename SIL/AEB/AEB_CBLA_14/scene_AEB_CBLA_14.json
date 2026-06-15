@@ -1,0 +1,74 @@
+{
+    "scenario_info": {
+        "caseID": "AEB_CBLA_14",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 20,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "2",
+        "map_init_utm_x": -12.25,
+        "map_init_utm_y": 333.803,
+        "map_init_zone": 49,
+        "map_file": "/home/stit21/ws/scenario-editor/odr/junction_1016.xodr",
+        "navi_route": "city_zhuanyangRoad_chechengWestRoad"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 8.33,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HumanDriving",
+            "cruise_speed_mps": 0.0,
+            "position": {
+                "initialX": "12.25",
+                "initialY": "-472.335",
+                "initialZ": "0",
+                "initialYaw": "1.57"
+            }
+        },
+        {
+            "name": "Bike",
+            "type": "ElectricBike",
+            "position_type": "WorldPosition",
+            "initialVelocity": 4.17,
+            "position": {
+                "initialX": "12.25",
+                "initialY": "-402.33",
+                "initialZ": "0",
+                "initialYaw": "1.57"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "Bike",
+            "mode": "LaneOffset1",
+            "action_details": {
+                "action_type": "LaneOffset1",
+                "action_template": "lane_offset1.j2",
+                "parameters": {
+                    "continuous": "false",
+                    "dynamicsShape": "linear",
+                    "maxLateralAcc": 3.5,
+                    "offset": "1.0"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 0,
+                    "rule": "greaterThan"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

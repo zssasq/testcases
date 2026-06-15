@@ -1,0 +1,75 @@
+{
+    "scenario_info": {
+        "caseID": "HNOP_541172",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 50,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "2",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/home/stit21/ws/scenario-editor/odr/changqingToll.xodr"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 13.89,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HNOP",
+            "cruise_speed_mps": 13.89,
+            "position": {
+                "initialX": "-22.024",
+                "initialY": "2254.007",
+                "initialZ": "0",
+                "initialYaw": "-1.55"
+            }
+        },
+        {
+            "name": "car",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 6.67,
+            "position": {
+                "initialX": "-21.66",
+                "initialY": "2053.97",
+                "initialZ": "-0.15",
+                "initialYaw": "4.73"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "car",
+            "mode": "LaneChange",
+            "action_details": {
+                "action_type": "LaneChange",
+                "action_template": "lane_change.j2",
+                "parameters": {
+                    "entityRef": "car",
+                    "lane_change_dir": 1,
+                    "duration": 2
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "RelativeDistance",
+                "trigger_template": "rel_distance_trigger.j2",
+                "parameters": {
+                    "owner": "car",
+                    "entity_ref": "ego",
+                    "relative_distance_type": "longitudinal",
+                    "rule": "lessThan",
+                    "value": "20"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

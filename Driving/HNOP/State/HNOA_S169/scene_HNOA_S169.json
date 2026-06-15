@@ -1,0 +1,82 @@
+{
+    "scenario_info": {
+        "caseID": "HNOA_S169",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 100,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "5",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/home/stit21/ws/scenario-editor/odr/changqingToll.xodr",
+        "navi_route": "changqingToll_hancai"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 8.33,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HNOP",
+            "cruise_speed_mps": 8.33,
+            "position": {
+                "initialX": "-7.01",
+                "initialY": "1713.596",
+                "initialZ": "0",
+                "initialYaw": "-1.549"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "action_template": null,
+                "parameters": {
+                    "signal_name": "EPS_SteeringTorqueValue",
+                    "signal_value": "2.3",
+                    "duration": "-1.0"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 15,
+                    "rule": "greaterThan"
+                }
+            }
+        },
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "action_template": null,
+                "parameters": {
+                    "signal_name": "IBC_FWAWarn",
+                    "signal_value": "2",
+                    "duration": "1.0"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 20,
+                    "rule": "greaterThan"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

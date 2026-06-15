@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OpenSCENARIO>
+	<FileHeader author="aiSim" date="2025-05-08T17:18:28" description="Test Controller Catalog" revMajor="0" revMinor="14"/>
+    <Catalog name="ControllerCatalog">
+      <Controller controllerType="movement" name="DefaultController">
+        <Properties>
+          <Property name="SafetyGapActive" value="false"/>
+          <Property name="SafetyGapMeters" value="5.000000"/>
+        </Properties>
+      </Controller>
+    </Catalog>
+</OpenSCENARIO>

@@ -1,0 +1,103 @@
+{
+    "scenario_info": {
+        "caseID": "ESA_pilot_planning_4340_2_01",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 30,
+        "engine": "AISIM",
+        "name": "FCTA_ESA_pilot_planning_4340_2_01",
+        "description": " [功能表现: 不响应]"
+    },
+    "map_config": {
+        "map_id": "1",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/home/SENSETIME/shaoyi.vendor/ws/fangzhen/scenario-editor-dev/odr/changqingToll.xodr",
+        "navi_route": "changqingToll_hancai"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 14.17,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HumanDriving",
+            "cruise_speed_mps": 0.0,
+            "position": {
+                "initialX": "-10.79",
+                "initialY": "1713.52",
+                "initialZ": "0",
+                "initialYaw": "-1.549"
+            }
+        },
+        {
+            "name": "car",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 0.0,
+            "position": {
+                "initialX": "-4.46",
+                "initialY": "1413.59",
+                "initialZ": "0.04",
+                "initialYaw": "4.73"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "action_template": null,
+                "parameters": {
+                    "signal_name": "panel_steering",
+                    "signal_value": "30100",
+                    "duration": "0.5"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "DefinitionTrigger",
+                "trigger_template": null,
+                "parameters": {
+                    "signals_group": [
+                        {
+                            "signal_name": "HAD_CAMERA_FCWSt",
+                            "signal_value": "6",
+                            "delay": 0.3,
+                            "rule": "equalTo",
+                            "logic_to_next": null
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "owner": "ego",
+            "mode": "FaultInjectionAction",
+            "action_details": {
+                "action_type": "FaultInjectionAction",
+                "action_template": null,
+                "parameters": {
+                    "Alarm_Id": "4340",
+                    "Alarm_Object": "2",
+                    "Alarm_Status": "1.0"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 1,
+                    "rule": "greaterThan"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

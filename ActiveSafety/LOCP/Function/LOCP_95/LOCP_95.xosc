@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OpenSCENARIO>
+	<FileHeader author="aiSim" date="2025-09-24T10:49:07" description="aiSim generated: changqingToll scenario with 2 vehicle(s)" revMajor="0" revMinor="12"/>
+	<ParameterDeclarations/>
+	<CatalogLocations/>
+	<RoadNetwork>
+		<AiSimMap name="changqingToll"/>
+	</RoadNetwork>
+	<Entities>
+		<ScenarioObject name="ego">
+			<Vehicle name="car" vehicleCategory="car">
+				<BoundingBox>
+					<Center x="0.000000" y="0.000000" z="0.000000"/>
+					<Dimensions width="0.000000" length="0.000000" height="0.000000"/>
+				</BoundingBox>
+				<Performance maxAcceleration="0.000000" maxDeceleration="0.000000" maxSpeed="0.000000"/>
+				<Axles>
+					<FrontAxle maxSteering="0.000000" positionX="0.000000" positionZ="0.000000" trackWidth="0.000000" wheelDiameter="0.000000"/>
+					<RearAxle maxSteering="0.000000" positionX="0.000000" positionZ="0.000000" trackWidth="0.000000" wheelDiameter="0.000000"/>
+				</Axles>
+				<Properties>
+					<Property name="color" value="WhiteSolid"/>
+					<Property name="type" value="Citroen C4"/>
+				</Properties>
+			</Vehicle>
+		</ScenarioObject>
+		<ScenarioObject name="exo">
+			<Vehicle name="car" vehicleCategory="car">
+				<BoundingBox>
+					<Center x="0.000000" y="0.000000" z="0.000000"/>
+					<Dimensions width="0.000000" length="0.000000" height="0.000000"/>
+				</BoundingBox>
+				<Performance maxAcceleration="0.000000" maxDeceleration="0.000000" maxSpeed="0.000000"/>
+				<Axles>
+					<FrontAxle maxSteering="0.000000" positionX="0.000000" positionZ="0.000000" trackWidth="0.000000" wheelDiameter="0.000000"/>
+					<RearAxle maxSteering="0.000000" positionX="0.000000" positionZ="0.000000" trackWidth="0.000000" wheelDiameter="0.000000"/>
+				</Axles>
+				<Properties>
+					<Property name="color" value="RedMetal"/>
+					<Property name="type" value="Superbike"/>
+				</Properties>
+			</Vehicle>
+		</ScenarioObject>
+	</Entities>
+	<Storyboard>
+		<Init>
+			<Actions>
+				<Private entityRef="ego">
+					<PrivateAction>
+						<LongitudinalAction>
+							<SpeedAction>
+								<SpeedActionDynamics dynamicsDimension="time" dynamicsShape="linear" value="0.000000"/>
+								<SpeedActionTarget>
+									<AbsoluteTargetSpeed value="27.777000"/>
+								</SpeedActionTarget>
+							</SpeedAction>
+						</LongitudinalAction>
+					</PrivateAction>
+					<PrivateAction>
+						<TeleportAction>
+							<Position>
+								<WorldPosition x="-1.102624" y="1436.533081" z="-0.103155" h="-1.549775" p="0.000000" r="0.000000"/>
+							</Position>
+						</TeleportAction>
+					</PrivateAction>
+				</Private>
+				<Private entityRef="exo">
+					<PrivateAction>
+						<LongitudinalAction>
+							<SpeedAction>
+								<SpeedActionDynamics dynamicsDimension="time" dynamicsShape="linear" value="0.000000"/>
+								<SpeedActionTarget>
+									<AbsoluteTargetSpeed value="6.944000"/>
+								</SpeedActionTarget>
+							</SpeedAction>
+						</LongitudinalAction>
+					</PrivateAction>
+					<PrivateAction>
+						<TeleportAction>
+							<Position>
+								<WorldPosition x="25.771755" y="677.642273" z="-0.043828" h="1.591532" p="0.000000" r="0.000000"/>
+							</Position>
+						</TeleportAction>
+					</PrivateAction>
+				</Private>
+			</Actions>
+		</Init>
+		<Story name="Story">
+			<Act name="Act">
+				<ManeuverGroup name="ManeuverGroup" maximumExecutionCount="1">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="exo"/>
+					</Actors>
+					<Maneuver name="Maneuver">
+						<Event name="Event" priority="override">
+							<Action name="Action">
+								<PrivateAction>
+									<LateralAction>
+										<LaneOffsetAction continuous="false">
+											<LaneOffsetActionDynamics dynamicsShape="linear"/>
+											<LaneOffsetTarget>
+												<AbsoluteTargetLaneOffset value="9.500000"/>
+											</LaneOffsetTarget>
+										</LaneOffsetAction>
+									</LateralAction>
+								</PrivateAction>
+							</Action>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="" delay="0.000000" conditionEdge="none">
+							<ByValueCondition>
+								<SimulationTimeCondition value="0.000000" rule="greaterOrEqual"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+			</Act>
+		</Story>
+		<StopTrigger/>
+	</Storyboard>
+</OpenSCENARIO>
+

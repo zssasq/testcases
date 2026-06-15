@@ -1,0 +1,30 @@
+name: ssr_p_0020_06
+scenario: 
+  dataurl: http://datapro.senseauto.com/data/space/dongfeng-59/dataPreview?bucketName=sdc3-dongfeng&pathName=%E6%A0%B9%E7%9B%AE%E5%BD%95%2Fdongfeng%2Fsegment%2Ffeature%2F48427%2F2025_08%2Fepai7-962%2F2025_08_10%2F2025_08_10_16_05_00
+  local:
+
+platform: "thor"
+
+alias:
+  rr: /sensor/camera/right_rear_camera/encode
+
+common_dir: ssr_p
+include:
+  - common/ego.yaml
+  
+prepare:
+  - ego.vel >= 1/3.6
+
+steps:
+  - rr:f = 5 when t>1 dur 14s
+
+
+expects:
+  - rr:f change(20,5) when t>1 && t < 15
+  - rr:f change(5,20) when t>15
+  
+metrics:
+  - name: SsrFaultCheckMetric
+    params:
+      topic: /sensor/camera/right_rear_camera/encode
+      fault_id: 201006

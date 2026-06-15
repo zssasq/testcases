@@ -1,0 +1,62 @@
+{
+    "scenario_info": {
+        "caseID": "CNOP56",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 45,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "3",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/data/AISIM/shi/scenario-editor/odr/changqingToll.xodr"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 13.89,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HNOP",
+            "cruise_speed_mps": 13.89,
+            "position": {
+                "initialX": "13.3",
+                "initialY": "932.85",
+                "initialZ": "-0.13",
+                "initialYaw": "-1.55"
+            }
+        },
+        {
+            "name": "car",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 0.0,
+            "position": {
+                "initialX": "15.32",
+                "initialY": "832.87",
+                "initialZ": "-0.12",
+                "initialYaw": "4.73"
+            }
+        },
+        {
+            "name": "car1",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 2.78,
+            "position": {
+                "initialX": "11.74",
+                "initialY": "822.80",
+                "initialZ": "-0.12",
+                "initialYaw": "4.73"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [],
+    "evaluation_rule": []
+}

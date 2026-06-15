@@ -1,0 +1,73 @@
+{
+    "scenario_info": {
+        "caseID": "SIL_FCTAB_016",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 30,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "1",
+        "map_init_utm_x": -12.25,
+        "map_init_utm_y": 333.803,
+        "map_init_zone": 49,
+        "map_file": "/home/SENSETIME/shaoyi.vendor/ws/fangzhen/scenario-editor-dev/odr/junction_1016.xodr",
+        "navi_route": "changqingToll_hancai"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 0.34,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HumanDriving",
+            "cruise_speed_mps": 0.0,
+            "position": {
+                "initialX": "-67.899",
+                "initialY": "-15.75",
+                "initialZ": "0",
+                "initialYaw": "0"
+            }
+        },
+        {
+            "name": "car",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 4.63,
+            "position": {
+                "initialX": "-117.90",
+                "initialY": "-15.75",
+                "initialZ": "-0.00",
+                "initialYaw": "6.28"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "car",
+            "mode": "LaneChange",
+            "action_details": {
+                "action_type": "LaneChange",
+                "action_template": "lane_change.j2",
+                "parameters": {
+                    "entityRef": "car",
+                    "lane_change_dir": 1,
+                    "duration": 1
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 3,
+                    "rule": "greaterThan"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

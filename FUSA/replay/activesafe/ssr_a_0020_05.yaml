@@ -1,0 +1,29 @@
+name: ssr_a_0020_05
+scenario: 
+  dataurl: http://datapro.senseauto.com/data/space/dongfeng-59/dataPreview?bucketName=sdc3-dongfeng&pathName=%E6%A0%B9%E7%9B%AE%E5%BD%95%2Fdongfeng%2Fsegment%2Ffeature%2F48467%2F2025_08%2Fepai7-964%2F2025_08_10%2F2025_08_10_11_03_19
+  local:
+
+platform: "thor"
+
+alias:
+  lr: /sensor/camera/left_rear_camera/encode
+
+common_dir: ssr_a
+include:
+  - common/ego.yaml
+  
+prepare:
+  - ego.vel >= 10/3.6
+
+steps:
+  - lr:f = 5 when t>1
+
+
+expects:
+  - lr:f change(20,5) when t>1
+  
+metrics:
+  - name: SsrFaultCheckMetric
+    params:
+      topic: /sensor/camera/left_rear_camera/encode
+      fault_id: 201005

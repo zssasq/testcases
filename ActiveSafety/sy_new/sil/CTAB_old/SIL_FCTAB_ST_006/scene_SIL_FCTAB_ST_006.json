@@ -1,0 +1,69 @@
+{
+    "scenario_info": {
+        "caseID": "SIL_FCTAB_ST_002",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 30,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "1",
+        "map_init_utm_x": -12.25,
+        "map_init_utm_y": 333.803,
+        "map_init_zone": 49,
+        "map_file": "/home/SENSETIME/shaoyi.vendor/ws/fangzhen/scenario-editor-dev/odr/junction_1016.xodr",
+        "navi_route": "changqingToll_hancai"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": -0.31,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HumanDriving",
+            "cruise_speed_mps": 0.0,
+            "position": {
+                "initialX": "-67.899",
+                "initialY": "-15.75",
+                "initialZ": "0",
+                "initialYaw": "0"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "action_template": null,
+                "parameters": {
+                    "signal_name": "panel_brake",
+                    "signal_value": "-3.5",
+                    "duration": "2.0"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "RSCLTrigger",
+                "trigger_template": null,
+                "parameters": {
+                    "signals_group": [
+                        {
+                            "topic_name": "/tap/as_debug",
+                            "signal_name": "asInfo.ctsFront.warnState",
+                            "signal_value": "ACTIVE",
+                            "delay": 0.0,
+                            "rule": "equalTo",
+                            "logic_to_next": null
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

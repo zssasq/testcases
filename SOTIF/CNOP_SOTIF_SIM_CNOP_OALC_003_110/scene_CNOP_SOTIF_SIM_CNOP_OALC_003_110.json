@@ -1,0 +1,63 @@
+{
+    "scenario_info": {
+        "caseID": "CNOP_SOTIF_SIM_CNOP_OALC_003_110",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 60,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "3",
+        "map_init_utm_x": 1.23456,
+        "map_init_utm_y": 4.53212,
+        "map_init_zone": 49,
+        "map_file": "/home/stit21/ws/scenario-editor/odr/wuhan_straight_0311.xodr",
+        "navi_route": "city_chechengWestRoad"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 8.33,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "CNOP",
+            "cruise_speed_mps": 8.33,
+            "position": {
+                "initialX": "-1274.937",
+                "initialY": "-2007.413",
+                "initialZ": "0",
+                "initialYaw": "0.942"
+            }
+        },
+        {
+            "name": "car1",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 2.78,
+            "position": {
+                "initialX": "-1187.18",
+                "initialY": "-1885.77",
+                "initialZ": "0.00",
+                "initialYaw": "0.95"
+            }
+        },
+        {
+            "name": "car2",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 11.11,
+            "position": {
+                "initialX": "-1334.18",
+                "initialY": "-2087.83",
+                "initialZ": "0.00",
+                "initialYaw": "0.99"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [],
+    "evaluation_rule": []
+}

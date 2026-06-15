@@ -1,0 +1,118 @@
+{
+    "scenario_info": {
+        "caseID": "HNOP_SOTIF_D_SW_058",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 60,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "1",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/home/stit21/ws/scenario-editor/odr/changqingToll.xodr",
+        "navi_route": "changqingToll_hancai"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 8.33,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HNOP",
+            "cruise_speed_mps": 8.33,
+            "position": {
+                "initialX": "-10.79",
+                "initialY": "1713.52",
+                "initialZ": "0",
+                "initialYaw": "-1.549"
+            }
+        },
+        {
+            "name": "car1",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 0.0,
+            "position": {
+                "initialX": "-2.78",
+                "initialY": "1513.64",
+                "initialZ": "-0.01",
+                "initialYaw": "4.73"
+            }
+        },
+        {
+            "name": "bike",
+            "type": "Bike",
+            "position_type": "WorldPosition",
+            "initialVelocity": 0.28,
+            "position": {
+                "initialX": "1.26",
+                "initialY": "1503.73",
+                "initialZ": "-0.01",
+                "initialYaw": "4.73"
+            }
+        },
+        {
+            "name": "car2",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 0.0,
+            "position": {
+                "initialX": "1.05",
+                "initialY": "1513.72",
+                "initialZ": "-0.01",
+                "initialYaw": "4.73"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "bike",
+            "mode": "FollowTrajectoryAction",
+            "action_details": {
+                "action_type": "FollowTrajectoryAction",
+                "action_template": "follow_trajectory_action.j2",
+                "parameters": [
+                    {
+                        "id": 0,
+                        "t": "1",
+                        "x": "-2.563",
+                        "y": "1503.296",
+                        "z": "0",
+                        "h": "0.0"
+                    },
+                    {
+                        "id": 1,
+                        "t": "2",
+                        "x": "-6.288",
+                        "y": "1501.052",
+                        "z": "0.0",
+                        "h": "0.0"
+                    },
+                    {
+                        "id": 2,
+                        "t": "3",
+                        "x": "-10.055",
+                        "y": "1499.984",
+                        "z": "0.0",
+                        "h": "0.0"
+                    }
+                ]
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 1,
+                    "rule": "greaterThan"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

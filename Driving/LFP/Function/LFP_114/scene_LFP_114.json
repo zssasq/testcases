@@ -1,0 +1,39 @@
+{
+    "scenario_info": {
+        "caseID": "LFP_114",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 45,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "3",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/home/stit21/ws/scenario-editor/odr/curve_roads.xodr",
+        "navi_route": "changqingToll_hancai"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 11.11,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "LFP",
+            "cruise_speed_mps": 11.11,
+            "position": {
+                "initialX": "-952.412",
+                "initialY": "-380.274",
+                "initialZ": "0",
+                "initialYaw": "-1.57"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [],
+    "evaluation_rule": []
+}

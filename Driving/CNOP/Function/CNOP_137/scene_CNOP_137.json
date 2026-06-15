@@ -1,0 +1,176 @@
+{
+    "scenario_info": {
+        "caseID": "CNOP_137",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 60,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "3",
+        "map_init_utm_x": 1.23456,
+        "map_init_utm_y": 4.53212,
+        "map_init_zone": 49,
+        "map_file": "/home/stit21/ws/scenario-editor/odr/wuhan_straight_0311.xodr",
+        "navi_route": "city_chechengWestRoad"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 22.22,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "CNOP",
+            "cruise_speed_mps": 22.22,
+            "position": {
+                "initialX": "-1274.937",
+                "initialY": "-2007.413",
+                "initialZ": "0",
+                "initialYaw": "0.942"
+            }
+        },
+        {
+            "name": "truck1",
+            "type": "Truck",
+            "position_type": "WorldPosition",
+            "initialVelocity": 2.78,
+            "position": {
+                "initialX": "-1096.68",
+                "initialY": "-1766.10",
+                "initialZ": "0.00",
+                "initialYaw": "0.94"
+            }
+        },
+        {
+            "name": "truck2",
+            "type": "Truck",
+            "position_type": "WorldPosition",
+            "initialVelocity": 2.78,
+            "position": {
+                "initialX": "-1090.82",
+                "initialY": "-1758.01",
+                "initialZ": "0.00",
+                "initialYaw": "0.94"
+            }
+        },
+        {
+            "name": "truck3",
+            "type": "Truck",
+            "position_type": "WorldPosition",
+            "initialVelocity": 2.78,
+            "position": {
+                "initialX": "-1102.52",
+                "initialY": "-1774.21",
+                "initialZ": "0.00",
+                "initialYaw": "0.94"
+            }
+        },
+        {
+            "name": "truck4",
+            "type": "Truck",
+            "position_type": "WorldPosition",
+            "initialVelocity": 2.78,
+            "position": {
+                "initialX": "-1084.95",
+                "initialY": "-1749.91",
+                "initialZ": "0.00",
+                "initialYaw": "0.94"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "truck1",
+            "mode": "LaneOffset1",
+            "action_details": {
+                "action_type": "LaneOffset1",
+                "action_template": "lane_offset1.j2",
+                "parameters": {
+                    "continuous": "false",
+                    "dynamicsShape": "linear",
+                    "maxLateralAcc": 3.5,
+                    "offset": "0.3"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 1,
+                    "rule": "greaterThan"
+                }
+            }
+        },
+        {
+            "owner": "truck2",
+            "mode": "LaneOffset1",
+            "action_details": {
+                "action_type": "LaneOffset1",
+                "action_template": "lane_offset1.j2",
+                "parameters": {
+                    "continuous": "false",
+                    "dynamicsShape": "linear",
+                    "maxLateralAcc": 3.5,
+                    "offset": "0.3"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 1,
+                    "rule": "greaterThan"
+                }
+            }
+        },
+        {
+            "owner": "truck3",
+            "mode": "LaneOffset1",
+            "action_details": {
+                "action_type": "LaneOffset1",
+                "action_template": "lane_offset1.j2",
+                "parameters": {
+                    "continuous": "false",
+                    "dynamicsShape": "linear",
+                    "maxLateralAcc": 3.5,
+                    "offset": "0.3"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 1,
+                    "rule": "greaterThan"
+                }
+            }
+        },
+        {
+            "owner": "truck4",
+            "mode": "LaneOffset1",
+            "action_details": {
+                "action_type": "LaneOffset1",
+                "action_template": "lane_offset1.j2",
+                "parameters": {
+                    "continuous": "false",
+                    "dynamicsShape": "linear",
+                    "maxLateralAcc": 3.5,
+                    "offset": "0.3"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 1,
+                    "rule": "greaterThan"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

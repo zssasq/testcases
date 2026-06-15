@@ -1,0 +1,95 @@
+{
+    "scenario_info": {
+        "caseID": "BSD_040",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 40,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "1",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/home/SENSETIME/shaoyi.vendor/ws/fangzhen/scenario-editor-dev/odr/changqingToll.xodr",
+        "navi_route": "changqingToll_hancai"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 4.17,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HumanDriving",
+            "cruise_speed_mps": 0.0,
+            "position": {
+                "initialX": "-10.79",
+                "initialY": "1713.52",
+                "initialZ": "0",
+                "initialYaw": "-1.549"
+            }
+        },
+        {
+            "name": "car",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 8.06,
+            "position": {
+                "initialX": "-8.68",
+                "initialY": "1793.58",
+                "initialZ": "0.09",
+                "initialYaw": "4.73"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "car",
+            "mode": "SpeedChangeWithRate",
+            "action_details": {
+                "action_type": "SpeedChangeWithRate",
+                "action_template": "speed_change_with_rate.j2",
+                "parameters": {
+                    "acceleration": "4",
+                    "target_speed": "15"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "RelativeDistance",
+                "trigger_template": "rel_distance_trigger.j2",
+                "parameters": {
+                    "owner": "car",
+                    "entity_ref": "ego",
+                    "relative_distance_type": "longitudinal",
+                    "rule": "lessThan",
+                    "value": "7"
+                }
+            }
+        },
+        {
+            "owner": "car",
+            "mode": "SpeedChangeWithRate",
+            "action_details": {
+                "action_type": "SpeedChangeWithRate",
+                "action_template": "speed_change_with_rate.j2",
+                "parameters": {
+                    "acceleration": "4",
+                    "target_speed": "5"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 21,
+                    "rule": "greaterThan"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

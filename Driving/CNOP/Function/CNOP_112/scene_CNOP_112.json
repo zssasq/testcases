@@ -1,0 +1,76 @@
+{
+    "scenario_info": {
+        "caseID": "CNOP_112",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 60,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "3",
+        "map_init_utm_x": 1.23456,
+        "map_init_utm_y": 4.53212,
+        "map_init_zone": 49,
+        "map_file": "/home/stit21/ws/scenario-editor/odr/wuhan_straight_0311.xodr",
+        "navi_route": "city_chechengWestRoad"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 16.67,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "CNOP",
+            "cruise_speed_mps": 16.67,
+            "position": {
+                "initialX": "-1274.937",
+                "initialY": "-2007.413",
+                "initialZ": "0",
+                "initialYaw": "0.942"
+            }
+        },
+        {
+            "name": "Ebike",
+            "type": "ElectricBike",
+            "position_type": "WorldPosition",
+            "initialVelocity": 6.94,
+            "position": {
+                "initialX": "-1219.13",
+                "initialY": "-1924.37",
+                "initialZ": "0",
+                "initialYaw": "0.95"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "Ebike",
+            "mode": "LaneChange",
+            "action_details": {
+                "action_type": "LaneChange",
+                "action_template": "lane_change.j2",
+                "parameters": {
+                    "entityRef": "Ebike",
+                    "lane_change_dir": -1,
+                    "duration": 3
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "RelativeDistance",
+                "trigger_template": "rel_distance_trigger.j2",
+                "parameters": {
+                    "owner": "Ebike",
+                    "entity_ref": "ego",
+                    "relative_distance_type": "longitudinal",
+                    "rule": "lessThan",
+                    "value": "30"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

@@ -1,0 +1,98 @@
+{
+    "scenario_info": {
+        "caseID": "CNOP33",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 40,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "4",
+        "map_init_utm_x": 123456,
+        "map_init_utm_y": 453212,
+        "map_init_zone": 49,
+        "map_file": "/data/AISIM/shi/scenario-editor/odr/changqingToll.xodr"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 8.33,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "HNOP",
+            "cruise_speed_mps": 13.89,
+            "position": {
+                "initialX": "8.4",
+                "initialY": "983.81",
+                "initialZ": "-0.11",
+                "initialYaw": "-1.55"
+            }
+        },
+        {
+            "name": "car",
+            "type": "ElectricBike",
+            "position_type": "WorldPosition",
+            "initialVelocity": 5.56,
+            "position": {
+                "initialX": "5.72",
+                "initialY": "933.75",
+                "initialZ": "-0.13",
+                "initialYaw": "4.73"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "car",
+            "mode": "LaneOffset1",
+            "action_details": {
+                "action_type": "LaneOffset1",
+                "action_template": "lane_offset1.j2",
+                "parameters": {
+                    "continuous": "false",
+                    "dynamicsShape": "linear",
+                    "maxLateralAcc": 3.5,
+                    "offset": "-2.5"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "RelativeDistance",
+                "trigger_template": "rel_distance_trigger.j2",
+                "parameters": {
+                    "owner": "car",
+                    "entity_ref": "ego",
+                    "relative_distance_type": "longitudinal",
+                    "rule": "lessThan",
+                    "value": "15"
+                }
+            }
+        },
+        {
+            "owner": "car",
+            "mode": "LaneOffset1",
+            "action_details": {
+                "action_type": "LaneOffset1",
+                "action_template": "lane_offset1.j2",
+                "parameters": {
+                    "continuous": "false",
+                    "dynamicsShape": "linear",
+                    "maxLateralAcc": 3.5,
+                    "offset": "-1"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 1,
+                    "rule": "greaterThan"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

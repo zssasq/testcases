@@ -1,0 +1,1416 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<OpenDRIVE>
+  <header revMajor="1" revMinor="4" name="" version="2.00" date="2024-09-19T14:40:05" north="503.08278626870089" west="-521.31516415066676" east="521.26562841281861" south="-502.69944563038655" vendor="51World">
+    <geoReference />
+    <userData code="originLat" value="0" />
+    <userData code="originLong" value="0" />
+    <userData code="originAlt" value="0" />
+    <userData code="originHdg" value="0" />
+    <userData code="RnkMajorVersion" value="1" />
+    <userData code="RnkMinorVersion" value="1" />
+    <userData code="localEnuExt" value="6378137,0,0;0,1,0;0,0,1;1,0,0" />
+  </header>
+  <road id="1" junction="-1" length="474.01328123370342" name="Road(1)">
+    <link>
+      <successor contactPoint="start" elementId="242" elementType="junction" />
+    </link>
+    <type s="0" type="town">
+      <speed max="undefined" unit="km/h" />
+    </type>
+    <planView>
+      <geometry hdg="0.00" length="473.99999999999994" s="0" x="-500" y="0">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="-9.3132257461547852E-10" b="9.8238017071839E-13" c="6.2174212853316589E-15" d="-8.7443692804061516E-18" s="0" />
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0" b="0" c="0" d="0" s="0" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="left" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="right" />
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="0" b="0" c="0" d="0" s="0" />
+      <laneSection s="0" singleSide="false">
+        <left>
+          <lane id="7" level="false" type="border">
+            <width a="5.0000000000000036" b="-3.7474829506174384E-18" c="-2.3717579970998257E-20" d="3.3357121572198854E-23" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.01332115669169" />
+          </lane>
+          <lane id="6" level="false" type="driving">
+            <width a="3.5" b="3.7474829506174384E-18" c="2.3717579970998257E-20" d="-3.3357121572198854E-23" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.01332115669169" />
+          </lane>
+          <lane id="5" level="false" type="driving">
+            <width a="3.4999992226566992" b="1.4517623284472432E-08" c="9.1881109478132221E-11" d="-1.2922437038966214E-13" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.01332115669169" />
+          </lane>
+          <lane id="4" level="false" type="driving">
+            <width a="3.4999972388591978" b="-1.3664285808033845E-08" c="-8.64803911503381E-11" d="1.2162863684830325E-13" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.01332115669169" />
+          </lane>
+          <lane id="3" level="false" type="driving">
+            <width a="3.4999950232668073" b="1.6811443748316816E-08" c="1.0639855252116938E-10" d="-1.4964214122233818E-13" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.01332115669169" />
+          </lane>
+          <lane id="2" level="false" type="driving">
+            <width a="3.4999942225942049" b="-1.4591889378704384E-08" c="-9.2351134834824749E-11" d="1.298854282611404E-13" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.01332115669169" />
+          </lane>
+          <lane id="1" level="false" type="driving">
+            <width a="3.5000073192962113" b="-1.7726498440382959E-07" c="-1.1218987515250969E-09" d="1.5778723247585395E-12" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.01332115669169" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="false" type="none">
+            <roadMark color="yellow" height="0" laneChange="none" material="" type="solid" weight="standard" width="0.15" sOffset="0" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <width a="3.5000125143177439" b="1.9701433113067244E-07" c="1.2468911041315779E-09" d="-1.753665348610626E-12" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.01332115669169" />
+          </lane>
+          <lane id="-2" level="false" type="driving">
+            <width a="3.4999943487343677" b="-1.8771529146708419E-08" c="-1.1880380767283659E-10" d="1.6708926713911983E-13" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.01332115669169" />
+          </lane>
+          <lane id="-3" level="false" type="driving">
+            <width a="3.4999872854879923" b="1.08842786306452E-08" c="6.8885903483300811E-11" d="-9.6883217426859434E-14" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.01332115669169" />
+          </lane>
+          <lane id="-4" level="false" type="driving">
+            <width a="3.4999952577884326" b="1.9557683760738247E-08" c="1.2377932995040408E-10" d="-1.740869921197914E-13" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.01332115669169" />
+          </lane>
+          <lane id="-5" level="false" type="driving">
+            <width a="3.500007568963893" b="-2.5241505316488398E-08" c="-1.5975187314684589E-10" d="2.2467986448575604E-13" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.01332115669169" />
+          </lane>
+          <lane id="-6" level="false" type="driving">
+            <width a="3.5000000000000036" b="-7.4949659012348768E-18" c="-4.7435159941996514E-20" d="6.6714243144397707E-23" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.01332115669169" />
+          </lane>
+          <lane id="-7" level="false" type="border">
+            <width a="5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.01332115669169" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="31" junction="-1" length="474.00084463165325" name="Road(31)">
+    <link>
+      <successor contactPoint="start" elementId="230" elementType="junction" />
+    </link>
+    <type s="0" type="town">
+      <speed max="undefined" unit="km/h" />
+    </type>
+    <planView>
+      <geometry hdg="1.5707963" length="473.99999999999994" s="0" x="0" y="-500">
+        <line />
+      </geometry>
+    </planView>
+
+    <elevationProfile>
+      <elevation a="0" b="0" c="0" d="0" s="0" />
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0" b="0" c="0" d="0" s="0" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="left" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="right" />
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="0" b="0" c="0" d="0" s="0" />
+      <laneSection s="0" singleSide="false">
+        <left>
+          <lane id="7" level="false" type="none">
+            <width a="500" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00084463107555" />
+          </lane>
+          <lane id="6" level="false" type="driving">
+            <width a="3.4999999999999964" b="7.49516318175688E-18" c="4.7437657126479493E-20" d="-6.67195113873706E-23" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00084463107555" />
+          </lane>
+          <lane id="5" level="false" type="driving">
+            <width a="3.4999999999999964" b="8.43205857947649E-18" c="5.336736426728943E-20" d="-7.9229419772502592E-23" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00084463107555" />
+          </lane>
+          <lane id="4" level="false" type="driving">
+            <width a="3.5000000000000053" b="-1.3116535568074541E-17" c="-8.69690380652124E-20" d="1.1675914492789856E-22" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00084463107555" />
+          </lane>
+          <lane id="3" level="false" type="driving">
+            <width a="3.4999999999999964" b="8.43205857947649E-18" c="5.336736426728943E-20" d="-7.9229419772502592E-23" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00084463107555" />
+          </lane>
+          <lane id="2" level="false" type="driving">
+            <width a="3.5000000000000009" b="9.3689539771961E-19" c="7.9062761877465817E-21" d="-4.1699694617106628E-24" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00084463107555" />
+          </lane>
+          <lane id="1" level="false" type="driving">
+            <width a="3.5000000000000009" b="9.3689539771961E-19" c="7.9062761877465817E-21" d="-4.1699694617106628E-24" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00084463107555" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="false" type="none">
+            <roadMark color="yellow" height="0" laneChange="none" material="" type="solid" weight="standard" width="0.15" sOffset="0" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <width a="3.5000000000000004" b="1.4053430965794151E-18" c="3.9531380938732908E-21" d="-8.3399389234213255E-24" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00084463107555" />
+          </lane>
+          <lane id="-2" level="false" type="driving">
+            <width a="3.5000000000000013" b="4.68447698859805E-19" c="3.9531380938732908E-21" d="-8.3399389234213255E-24" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00084463107555" />
+          </lane>
+          <lane id="-3" level="false" type="driving">
+            <width a="3.4999999999999982" b="6.55826778403727E-18" c="3.7554811891796263E-20" d="-6.2549541925659941E-23" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00084463107555" />
+          </lane>
+          <lane id="-4" level="false" type="driving">
+            <width a="3.5000000000000036" b="-7.49516318175688E-18" c="-4.7437657126479493E-20" d="6.67195113873706E-23" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00084463107555" />
+          </lane>
+          <lane id="-5" level="false" type="driving">
+            <width a="3.4999999999999964" b="-9.3689539771961E-19" c="-5.9297071408099366E-21" d="1.2509908385131988E-23" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00084463107555" />
+          </lane>
+          <lane id="-6" level="false" type="driving">
+            <width a="3.4999999999999964" b="7.49516318175688E-18" c="4.7437657126479493E-20" d="-6.67195113873706E-23" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00084463107555" />
+          </lane>
+          <lane id="-7" level="false" type="none">
+            <width a="500" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00084463107555" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="46" junction="-1" length="474.00108568149312" name="Road(46)">
+    <link>
+      <predecessor contactPoint="start" elementId="242" elementType="junction" />
+    </link>
+    <type s="0" type="town">
+      <speed max="undefined" unit="km/h" />
+    </type>
+    <planView>
+      <geometry hdg="1.5707963" length="473.99999999999994" s="0" x="" y="26">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="0" b="-9.824055289645144E-13" c="-6.217742270910958E-15" d="8.7450464548817142E-18" s="0" />
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0" b="0" c="0" d="0" s="0" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="left" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="right" />
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="0" b="0" c="0" d="0" s="0" />
+      <laneSection s="0" singleSide="false">
+        <left>
+          <lane id="7" level="false" type="none">
+            <width a="500" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00108568053452" />
+          </lane>
+          <lane id="6" level="false" type="driving">
+             <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00108568053452" />
+          </lane>
+          <lane id="5" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00108568053452" />
+          </lane>
+          <lane id="4" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00108568053452" />
+          </lane>
+          <lane id="3" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00108568053452" />
+          </lane>
+          <lane id="2" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00108568053452" />
+          </lane>
+          <lane id="1" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00108568053452" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="false" type="none">
+            <roadMark color="yellow" height="0" laneChange="none" material="" type="solid" weight="standard" width="0.15" sOffset="0" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00108568053452" />
+          </lane>
+          <lane id="-2" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00108568053452" />
+          </lane>
+          <lane id="-3" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00108568053452" />
+          </lane>
+          <lane id="-4" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00108568053452" />
+          </lane>
+          <lane id="-5" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00108568053452" />
+          </lane>
+          <lane id="-6" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00108568053452" />
+          </lane>
+          <lane id="-7" level="false" type="none">
+            <width a="500" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="474.00108568053452" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="61" junction="-1" length="473.99999999999994" name="Road(61)">
+    <link>
+      <predecessor contactPoint="start" elementId="237" elementType="junction" />
+    </link>
+    <type s="0" type="town">
+      <speed max="undefined" unit="km/h" />
+    </type>
+    <planView>
+      <geometry hdg="0" length="473.99999999999994" s="0" x="25.999999999999996" y="0">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="0" b="0" c="0" d="0" s="0" />
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0" b="0" c="0" d="0" s="0" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="left" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="right" />
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="0" b="0" c="0" d="0" s="0" />
+      <laneSection s="0" singleSide="false">
+        <left>
+          <lane id="7" level="false" type="border">
+            <width a="5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="473.9999999999992" />
+          </lane>
+          <lane id="6" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="473.9999999999992" />
+          </lane>
+          <lane id="5" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="473.9999999999992" />
+          </lane>
+          <lane id="4" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="473.9999999999992" />
+          </lane>
+          <lane id="3" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="473.9999999999992" />
+          </lane>
+          <lane id="2" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="473.9999999999992" />
+          </lane>
+          <lane id="1" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="473.9999999999992" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="false" type="none">
+            <roadMark color="yellow" height="0" laneChange="none" material="" type="solid" weight="standard" width="0.15" sOffset="0" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="473.9999999999992" />
+          </lane>
+          <lane id="-2" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="473.9999999999992" />
+          </lane>
+          <lane id="-3" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="473.9999999999992" />
+          </lane>
+          <lane id="-4" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="473.9999999999992" />
+          </lane>
+          <lane id="-5" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="473.9999999999992" />
+          </lane>
+          <lane id="-6" level="false" type="driving">
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="473.9999999999992" />
+          </lane>
+          <lane id="-7" level="false" type="border">
+            <width a="5" b="0" c="0" d="0" sOffset="0" />
+            <roadMark color="white" height="0" laneChange="both" material="" type="broken" weight="standard" width="0.15" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="473.9999999999992" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="167" junction="166" length="52.001210738237205" name="Road(167)">
+    <link>
+      <predecessor contactPoint="end" elementId="1" elementType="road" />
+      <successor contactPoint="start" elementId="61" elementType="road" />
+    </link>
+    <type s="0" type="town">
+      <speed max="undefined" unit="km/h" />
+    </type>
+    <planView>
+      <geometry hdg="0.00" length="52.00" s="0" x="-26" y="0">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="0" b="0" c="0" d="0" s="0" />
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0" b="0" c="0" d="0" s="0" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="left" />
+      <crossfall a="9.8967405801152726E-28" b="-9.515875149458841E-30" c="-5.4898001494771081E-31" d="7.0380414501136255E-33" s="0" side="right" />
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="0" b="0" c="0" d="0" s="0" />
+      <laneSection s="0" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <roadMark color="standard" height="0" laneChange="both" material="" type="none" weight="standard" width="0.15" sOffset="0" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.001210738237184" />
+          </lane>
+          <lane id="-2" level="false" type="driving">
+            <link>
+              <predecessor id="-2" />
+              <successor id="-2" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.001210738237184" />
+          </lane>
+          <lane id="-3" level="false" type="driving">
+            <link>
+              <predecessor id="-3" />
+              <successor id="-3" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.001210738237184" />
+          </lane>
+          <lane id="-4" level="false" type="driving">
+            <link>
+              <predecessor id="-4" />
+              <successor id="-4" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.001210738237184" />
+          </lane>
+          <lane id="-5" level="false" type="driving">
+            <link>
+              <predecessor id="-5" />
+              <successor id="-5" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.001210738237184" />
+          </lane>
+          <lane id="-6" level="false" type="driving">
+            <link>
+              <predecessor id="-6" />
+              <successor id="-6" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.001210738237184" />
+          </lane>
+          <lane id="-7" level="false" type="driving">
+            <link>
+              <predecessor id="-7" />
+              <successor id="-7" />
+            </link>
+            <width a="5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.001210738237184" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="176" junction="175" length="52.001210738237205" name="Road(176)">
+    <link>
+      <predecessor contactPoint="start" elementId="61" elementType="road" />
+      <successor contactPoint="end" elementId="1" elementType="road" />
+    </link>
+    <type s="0" type="town">
+      <speed max="undefined" unit="km/h" />
+    </type>
+    <planView>
+      <geometry hdg="3.1415926535897931" length="52.00" s="0" x="26" y="0">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="0" b="0" c="0" d="0" s="0" />
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0" b="0" c="0" d="0" s="0" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="left" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="right" />
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="0" b="0" c="0" d="0" s="0" />
+      <laneSection s="0" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <roadMark color="standard" height="0" laneChange="both" material="" type="none" weight="standard" width="0.15" sOffset="0" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.001210738237205" />
+          </lane>
+          <lane id="-2" level="false" type="driving">
+            <link>
+              <predecessor id="2" />
+              <successor id="2" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.001210738237205" />
+          </lane>
+          <lane id="-3" level="false" type="driving">
+            <link>
+              <predecessor id="3" />
+              <successor id="3" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.001210738237205" />
+          </lane>
+          <lane id="-4" level="false" type="driving">
+            <link>
+              <predecessor id="4" />
+              <successor id="4" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.001210738237205" />
+          </lane>
+          <lane id="-5" level="false" type="driving">
+            <link>
+              <predecessor id="5" />
+              <successor id="5" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.001210738237205" />
+          </lane>
+          <lane id="-6" level="false" type="driving">
+            <link>
+              <predecessor id="6" />
+              <successor id="6" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.001210738237205" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="194" junction="193" length="52.00016129817665" name="Road(194)">
+    <link>
+      <predecessor contactPoint="start" elementId="46" elementType="road" />
+      <successor contactPoint="end" elementId="31" elementType="road" />
+    </link>
+    <type s="0" type="town">
+      <speed max="undefined" unit="km/h" />
+    </type>
+    <planView>
+      <geometry hdg="4.712388900" length="52.00016129817665" s="0" x="0" y="26">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="0" b="0" c="0" d="0" s="0" />
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0" b="0" c="0" d="0" s="0" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="left" />
+      <crossfall a="2.3428591832921645E-14" b="4.2596991203282708E-13" c="2.4575111003420868E-14" d="-3.1506454838993707E-16" s="0" side="right" />
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="0" b="0" c="0" d="0" s="0" />
+      <laneSection s="0" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <roadMark color="standard" height="0" laneChange="both" material="" type="none" weight="standard" width="0.15" sOffset="0" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.000161298176657" />
+          </lane>
+          <lane id="-2" level="false" type="driving">
+            <link>
+              <predecessor id="2" />
+              <successor id="2" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.000161298176657" />
+          </lane>
+          <lane id="-3" level="false" type="driving">
+            <link>
+              <predecessor id="3" />
+              <successor id="3" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.000161298176657" />
+          </lane>
+          <lane id="-4" level="false" type="driving">
+            <link>
+              <predecessor id="4" />
+              <successor id="4" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.000161298176657" />
+          </lane>
+          <lane id="-5" level="false" type="driving">
+            <link>
+              <predecessor id="5" />
+              <successor id="5" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.000161298176657" />
+          </lane>
+          <lane id="-6" level="false" type="driving">
+            <link>
+              <predecessor id="6" />
+              <successor id="6" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.000161298176657" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="203" junction="202" length="52.000161298176664" name="Road(203)">
+    <link>
+      <predecessor contactPoint="end" elementId="31" elementType="road" />
+      <successor contactPoint="start" elementId="46" elementType="road" />
+    </link>
+    <type s="0" type="town">
+      <speed max="undefined" unit="km/h" />
+    </type>
+    <planView>
+      <geometry hdg="1.5707963" length="52.00016129817665" s="0" x="0" y="-26">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="0" b="0" c="0" d="0" s="0" />
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0" b="0" c="0" d="0" s="0" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="left" />
+      <crossfall a="-3.4250838543841092E-27" b="3.2933396444139564E-29" c="1.8999977474278146E-30" d="-2.4358869921357168E-32" s="0" side="right" />
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="0" b="0" c="0" d="0" s="0" />
+      <laneSection s="0" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <roadMark color="standard" height="0" laneChange="both" material="" type="none" weight="standard" width="0.15" sOffset="0" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.000161298176664" />
+          </lane>
+          <lane id="-2" level="false" type="driving">
+            <link>
+              <predecessor id="-2" />
+              <successor id="-2" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.000161298176664" />
+          </lane>
+          <lane id="-3" level="false" type="driving">
+            <link>
+              <predecessor id="-3" />
+              <successor id="-3" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.000161298176664" />
+          </lane>
+          <lane id="-4" level="false" type="driving">
+            <link>
+              <predecessor id="-4" />
+              <successor id="-4" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.000161298176664" />
+          </lane>
+          <lane id="-5" level="false" type="driving">
+            <link>
+              <predecessor id="-5" />
+              <successor id="-5" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.000161298176664" />
+          </lane>
+          <lane id="-6" level="false" type="driving">
+            <link>
+              <predecessor id="-6" />
+              <successor id="-6" />
+            </link>
+            <width a="3.5" b="0" c="0" d="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="52.000161298176664" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="212" junction="211" length="40.015270140676321" name="Road(212)">
+    <link>
+      <predecessor contactPoint="end" elementId="1" elementType="road" />
+      <successor contactPoint="start" elementId="46" elementType="road" />
+    </link>
+    <type s="0" type="town">
+      <speed max="undefined" unit="km/h" />
+    </type>
+    <planView>
+      <geometry hdg="6.26449589473268" length="25.210018933141754" s="0" x="-25.999999946097073" y="-1.007530860467221E-09">
+        <paramPoly3 aU="0" aV="0" bU="24.319773747297074" bV="8.8817841970012523E-15" cU="-0.30564019821979471" cV="18.152560725087866" dU="-3.2800361082677512" dV="-5.4423837619321027" pRange="normalized" />
+      </geometry>
+      <geometry hdg="0.945295055029754" length="12.9408267252535" s="25.210018933141754" x="-5.0319916383372174" y="12.320471691481902">
+        <paramPoly3 aU="0" aV="0" bU="12.802406798870521" bV="2.2204460492503131E-16" cU="0.62576148216431093" cV="2.5151590637835968" dU="-0.96602162805262815" dV="0.41682331053763821" pRange="normalized" />
+      </geometry>
+      <geometry hdg="1.4580667154743621" length="1.8644244822810672" s="38.150845658395255" x="-0.11222785420594761" y="24.139843254814558">
+        <paramPoly3 aU="0" aV="0" bU="1.8635391618956054" bV="3.4694469519536142E-16" cU="0.0029263210939203255" cV="0.094535103008508675" dU="-0.0054910062388604519" dV="0.0032002785132181077" pRange="normalized" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="0" b="0" c="0" d="0" s="0" />
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0" b="0" c="0" d="0" s="0" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="left" />
+      <crossfall a="-3.1709603618048368E-14" b="-8.3053530827388511E-13" c="-6.2266377711864772E-14" d="1.0373769395693733E-15" s="0" side="right" />
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="0" b="0" c="0" d="0" s="0" />
+      <laneSection s="0" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <roadMark color="standard" height="0" laneChange="both" material="" type="none" weight="standard" width="0.15" sOffset="0" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width a="3.5001710410694749" b="-0.0054948393404946946" c="-0.0013863181392575941" d="8.0320588770596977E-05" sOffset="0" />
+            <width a="3.3782690377180447" b="-0.0060516046114703556" c="8.8333484348553787E-05" d="2.0169154831011754E-05" sOffset="11.092408330582373" />
+            <width a="3.3537124169116614" b="0.00376681734127903" c="0.00094998937483862763" d="-3.874628027779976E-05" sOffset="23.193217418490416" />
+            <width a="3.4979772910663631" b="0.078551181385717192" c="-0.16223230950206258" d="0.086339508590652689" sOffset="39.083057899535788" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="40.015270140676314" />
+          </lane>
+          <lane id="-2" level="false" type="driving">
+            <link>
+              <predecessor id="-2" />
+              <successor id="-2" />
+            </link>
+            <width a="3.5001860423183864" b="-0.005104858082772926" c="-0.0011388797594028021" d="5.7171234316365246E-05" sOffset="0" />
+            <width a="3.3663447306439709" b="-0.0064877310450621962" c="0.00038066034313440897" d="1.1019509194377876E-05" sOffset="13.109209845233714" />
+            <width a="3.3562569185367348" b="0.0042260105006904853" c="0.00090256357959798527" d="-3.7624817566111562E-05" sOffset="24.201618175816087" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="40.015270140676314" />
+          </lane>
+          <lane id="-3" level="false" type="driving">
+            <link>
+              <predecessor id="-3" />
+              <successor id="-3" />
+            </link>
+            <width a="3.4997932674784309" b="-0.0052382518561969018" c="-0.0012262230882218318" d="6.5560794447435167E-05" sOffset="0" />
+            <width a="3.3730190961459936" b="-0.0066705992018511245" c="0.00017920064919669826" d="2.2517172309186354E-05" sOffset="12.100809087908043" />
+            <width a="3.3518072471652518" b="0.00392082933256323" c="0.00094559702871118638" d="-3.8693571976535536E-05" sOffset="23.193217418490416" />
+            <width a="3.4976218014416602" b="0.0794775786269926" c="-0.16370915037710013" d="0.087076842927869783" sOffset="39.083057899535788" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="40.015270140676314" />
+          </lane>
+          <lane id="-4" level="false" type="driving">
+            <link>
+              <predecessor id="-4" />
+              <successor id="-4" />
+            </link>
+            <width a="3.5001861974776585" b="-0.005285061612714026" c="-0.0012398371957764477" d="6.6366177891372675E-05" sOffset="0" />
+            <width a="3.3722791542910908" b="-0.0066951417214670345" c="0.00019518460983489704" d="2.1706773040593661E-05" sOffset="12.100809087908043" />
+            <width a="3.3516557058663974" b="0.0039424143266338354" c="0.0009437312789267754" d="-3.863732562041006E-05" sOffset="23.193217418490416" />
+            <width a="3.49756782381189" b="0.079561040741553152" c="-0.16372122830648328" d="0.087065408311175013" sOffset="39.083057899535788" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="40.015270140676314" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="219" junction="218" length="18.577172700338657" name="Road(219)">
+    <link>
+      <predecessor contactPoint="end" elementId="1" elementType="road" />
+      <successor contactPoint="end" elementId="31" elementType="road" />
+    </link>
+    <type s="0" type="town">
+      <speed max="undefined" unit="km/h" />
+    </type>
+    <planView>
+      <geometry hdg="6.26449589473268" length="8.51198297318646" s="0" x="-26.261639987677469" y="-13.997742225557989">
+        <paramPoly3 aU="0" aV="0" bU="8.349173310589574" bV="1.9984014443252818E-15" cU="0.058079955906529257" cV="-4.1580381024256194" dU="-0.68092357990636376" dV="0.99378075758412532" pRange="normalized" />
+      </geometry>
+      <geometry hdg="5.5713587573398362" length="8.6017797577027082" s="8.51198297318646" x="-18.595794310543134" y="-17.305839114196846">
+        <paramPoly3 aU="0" aV="0" bU="8.4435016675949" bV="5.3290705182007514E-15" cU="0.73122801530654868" cV="-2.2213551849952111" dU="-1.1126641395271033" dV="-0.287791997816913" pRange="normalized" />
+      </geometry>
+      <geometry hdg="4.8918351888711085" length="1.4634099694494918" s="17.113762730889167" x="-14.130459879872184" y="-24.471975369735279">
+        <paramPoly3 aU="0" aV="0" bU="1.4613386017790542" bV="8.7430063189231078E-16" cU="0.00712259509479507" cV="-0.12542340323126056" dU="-0.013027025645216073" dV="-0.0058087661083841" pRange="normalized" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="0" b="-5.013263264751266E-11" c="-8.09584431218623E-12" d="2.9053019146229377E-13" s="0" />
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0" b="0" c="0" d="0" s="0" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="left" />
+      <crossfall a="-1.2301662366532514E-14" b="7.1624304300315038E-12" c="1.1566502414924963E-12" d="-4.1507939525207766E-14" s="0" side="right" />
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="0" b="0" c="0" d="0" s="0" />
+      <laneSection s="0" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <roadMark color="standard" height="0" laneChange="both" material="" type="none" weight="standard" width="0.15" sOffset="0" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="-5" />
+              <successor id="5" />
+            </link>
+            <width a="3.499964642850165" b="-0.0089329495220154872" c="-0.0036065986216880647" d="0.00032063104654094383" sOffset="0" />
+            <width a="3.364787550882645" b="-0.01339658035579492" c="0.0036374011219783755" d="-0.00010537503029942511" sOffset="7.5662070872768536" />
+            <width a="3.3721937097845851" b="0.010776689707415349" c="0.0047041112365215684" d="-0.000507475722172223" sOffset="12.334996198832116" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="18.577172700338664" />
+          </lane>
+          <lane id="-2" level="false" type="driving">
+            <link>
+              <predecessor id="-6" />
+              <successor id="6" />
+            </link>
+            <width a="3.4999892955220298" b="-0.0039079272131937659" c="0.0028378275107598678" d="-0.0014856071434689725" sOffset="0" />
+            <width a="3.4778131555892582" b="-0.014210133202150707" c="-0.0063577808890282307" d="0.00091871400132196538" sOffset="2.83732765772882" />
+            <width a="3.3655932823404537" b="-0.015758834133683279" c="0.0023399234443444786" d="0.00032667030926254509" sOffset="7.5662070872768536" />
+            <width a="3.3576351579911434" b="0.013033260945793813" c="0.0088236793194432211" d="-0.0012027938338958386" sOffset="11.379242892420702" />
+            <width a="3.4901591047631055" b="0.029556954272643876" c="-0.019957889206321015" d="0.0039398602203908634" sOffset="16.158009424477768" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="18.577172700338664" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="224" junction="223" length="29.24074775731561" name="Road(224)">
+    <link>
+      <predecessor contactPoint="end" elementId="31" elementType="road" />
+      <successor contactPoint="start" elementId="61" elementType="road" />
+    </link>
+    <type s="0" type="town">
+      <speed max="undefined" unit="km/h" />
+    </type>
+    <planView>
+      <geometry hdg="1.5656150260106589" length="22.806269891134765" s="0" x="6.999906039638307" y="-26.03626894312271">
+        <paramPoly3 aU="0" aV="0" bU="21.731261394503246" bV="8.8817841970012523E-16" cU="0.32955549214089963" cV="-18.355464918072098" dU="-4.4214551756972735" dV="5.6629222166820945" pRange="normalized" />
+      </geometry>
+      <geometry hdg="0.42820708086660469" length="6.4344778661808437" s="22.806269891134765" x="19.783672799922" y="-8.4629075909256652">
+        <paramPoly3 aU="0" aV="0" bU="6.3861430048204681" bV="1.3322676295501878E-15" cU="0.20573692080757677" cV="-1.0995539141881379" dU="-0.32935593728263513" dV="-0.15089231552969951" pRange="normalized" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="1.862645149230957E-09" b="-3.1850162736774562E-11" c="-3.2677169887496571E-12" d="7.4501446084077884E-14" s="0" />
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0" b="0" c="0" d="0" s="0" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="left" />
+      <crossfall a="-6.6527636473656667E-11" b="1.1375843912372654E-12" c="1.1671224012586932E-13" d="-2.6609497380054642E-15" s="0" side="right" />
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="0" b="0" c="0" d="0" s="0" />
+      <laneSection s="0" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <roadMark color="standard" height="0" laneChange="both" material="" type="none" weight="standard" width="0.15" sOffset="0" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="-3" />
+              <successor id="-3" />
+            </link>
+            <width a="3.4999885616750759" b="-0.0043664692228527454" c="-0.0010273757180427052" d="4.9335892576530937E-05" sOffset="0" />
+            <width a="3.3700978544128413" b="-0.0036090516790519131" c="0.0024013500816610213" d="-0.00013329589760108896" sOffset="14.873654276827024" />
+            <width a="3.4349893345553069" b="0.012112291474320913" c="0.0011342610323349124" d="-0.0002111749437143088" sOffset="23.878682868831575" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="29.240747757315621" />
+          </lane>
+          <lane id="-2" level="false" type="driving">
+            <link>
+              <predecessor id="-4" />
+              <successor id="-4" />
+            </link>
+            <width a="3.4999967365223186" b="-0.00576837725699692" c="-0.0015296379579939014" d="8.7811012708915168E-05" sOffset="0" />
+            <width a="3.3627217780281042" b="-0.0073086961548860137" c="0.0018452514261616754" d="-7.3756568963585057E-05" sOffset="11.898923421461618" />
+            <width a="3.384042582045359" b="0.0087827908850738826" c="0.0025298434868141792" d="-0.00023743869897020092" sOffset="19.831539035769364" />
+            <width a="3.4903248875166106" b="0.026920965794666189" c="-0.020103871443894295" d="0.0044535109225037322" sOffset="27.095921801922003" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="29.240747757315621" />
+          </lane>
+          <lane id="-3" level="false" type="driving">
+            <link>
+              <predecessor id="-5" />
+              <successor id="-5" />
+            </link>
+            <width a="3.4993953747001125" b="-0.0026626454457833611" c="0.00055321649712192873" d="-0.00021990612129110885" sOffset="0" />
+            <width a="3.4729931961518794" b="-0.0095666895875785047" c="-0.0027735148515231839" d="0.000279965097694197" sOffset="4.9578847589423409" />
+            <width a="3.3665898501007065" b="-0.00887173806170674" c="0.0012287907071140121" d="4.8088694176043034E-05" sOffset="11.898923421461618" />
+            <width a="3.3674290643403646" b="0.0079004776921623027" c="0.0028374002537604024" d="-0.00023040049396009138" sOffset="17.848385132192426" />
+            <width a="3.4957646148198513" b="0.020576934899930566" c="-0.011809539228215427" d="0.0018048259125360486" sOffset="26.023508824225193" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="29.240747757315621" />
+          </lane>
+          <lane id="-4" level="false" type="driving">
+            <link>
+              <predecessor id="-6" />
+              <successor id="-6" />
+            </link>
+            <width a="3.4996523101231887" b="0.0035123194521472887" c="0.011569506593927281" d="-0.0049408313586684835" sOffset="0" />
+            <width a="3.5135832501874589" b="-0.0088948343556168371" c="-0.014038571891485638" d="0.0030311416995187496" sOffset="1.9831539035769363" />
+            <width a="3.4643726591751651" b="-0.0082321729966016791" c="-0.00054350441761664753" d="5.4591585124399155E-05" sOffset="3.9663078071538727" />
+            <width a="3.39930358809554" b="-0.018402533993395774" c="-0.0015402505686917948" d="0.00091007017042816639" sOffset="10.907346469673151" />
+            <width a="3.3548874878010349" b="-0.0025548737704010837" c="0.0014545655934392974" d="0.00018270367316169692" sOffset="13.882077325038555" />
+            <width a="3.3790367565318711" b="0.01760629797837546" c="0.00993207801946248" d="-0.0017719740265323826" sOffset="17.848385132192426" />
+            <width a="3.494551482054451" b="0.051062832067188896" c="-0.12099900667446399" d="0.055477321846123237" sOffset="21.8146929393463" />
+            <width a="3.48030221127361" b="-0.0077843260192882518" c="-0.0048753000959626215" d="0.0011912048602604158" sOffset="22.806269891134768" />
+            <width a="3.4444634085802051" b="-0.0032477809858572153" c="0.01132768129526017" d="-0.0023551321526811184" sOffset="26.023508824225193" />
+            <width a="3.4663703613618093" b="0.025682476325275806" c="0.024223995578561495" d="-0.018019232660391481" sOffset="28.16833477961881" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="29.240747757315621" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="231" junction="230" length="39.9576738706972" name="Road(231)">
+    <link>
+      <predecessor contactPoint="start" elementId="61" elementType="road" />
+      <successor contactPoint="end" elementId="31" elementType="road" />
+    </link>
+    <type s="0" type="town">
+      <speed max="undefined" unit="km/h" />
+    </type>
+    <planView>
+      <geometry hdg="3.1415926535897931" length="26.289601668928952" s="0" x="25.999999999999989" y="0">
+        <paramPoly3 aU="0" aV="0" bU="25.341692859548925" bV="2.6645352591003757E-15" cU="-0.10670722761168072" cV="18.805881095507164" dU="-3.6422407753466448" dV="-5.5410868435825158" pRange="normalized" />
+      </geometry>
+      <geometry hdg="4.1175168951613106" length="13.668072201768249" s="26.289601668928952" x="4.4072551434093974" y="-13.264794251924652">
+        <paramPoly3 aU="0" aV="0" bU="13.476251828408328" bV="-3.1086244689504383E-15" cU="0.89939078877611855" cV="2.9658041695535076" dU="-1.3582499005961495" dV="0.52086332316682071" pRange="normalized" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="0" b="0" c="0" d="0" s="0" />
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0" b="0" c="0" d="0" s="0" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="left" />
+      <crossfall a="-3.1860839180874954E-14" b="-8.3201388190232595E-13" c="-6.2467140949799885E-14" d="1.042221846245658E-15" s="0" side="right" />
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="0" b="0" c="0" d="0" s="0" />
+      <laneSection s="0" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <roadMark color="standard" height="0" laneChange="both" material="" type="none" weight="standard" width="0.15" sOffset="0" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width a="3.5001955046643247" b="-0.0056662615284547484" c="-0.0014658338665243331" d="8.59871027782452E-05" sOffset="0" />
+            <width a="3.3741492474423578" b="-0.0058311678988410423" c="0.00021806242742716009" d="1.2980624903975572E-05" sOffset="11.1225237830084" />
+            <width a="3.3586886603641619" b="0.0037733570249129361" c="0.00081635386171398589" d="-3.203296634732728E-05" sOffset="23.256186091744837" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="39.957673870697192" />
+          </lane>
+          <lane id="-2" level="false" type="driving">
+            <link>
+              <predecessor id="2" />
+              <successor id="2" />
+            </link>
+            <width a="3.49997944433037" b="-0.004762361936849902" c="-0.0010481316335092864" d="5.2175122081904E-05" sOffset="0" />
+            <width a="3.3747788460073171" b="-0.0062305054814578075" c="0.00028941270165650591" d="1.4606570956666776E-05" sOffset="13.144800834464473" />
+            <width a="3.3613815535350127" b="0.0039898801564276411" c="0.00089891430873603848" d="-3.7615883282774082E-05" sOffset="24.267324617472873" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="39.957673870697192" />
+          </lane>
+          <lane id="-3" level="false" type="driving">
+            <link>
+              <predecessor id="3" />
+              <successor id="3" />
+            </link>
+            <width a="3.4998025053894546" b="-0.004788098204968342" c="-0.0010688708751027062" d="5.3603925535854407E-05" sOffset="0" />
+            <width a="3.3739253108291232" b="-0.0055274895529625542" c="0.00031529805138082054" d="6.9349489880081905E-06" sOffset="13.144800834464473" />
+            <width a="3.3656651220880223" b="0.00428747993901355" c="0.0009720702025297831" d="-4.3712009275327974E-05" sOffset="25.278463143200909" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="39.957673870697192" />
+          </lane>
+          <lane id="-4" level="false" type="driving">
+            <link>
+              <predecessor id="4" />
+              <successor id="4" />
+            </link>
+            <width a="3.5001672513912236" b="-0.0048258715516804355" c="-0.0010782118625914387" d="5.4095934015992617E-05" sOffset="0" />
+            <width a="3.3732970105921289" b="-0.0055581565169004052" c="0.000322563397881967" d="6.6837702984065562E-06" sOffset="13.144800834464473" />
+            <width a="3.3652856629208792" b="0.004316165555601454" c="0.00097504563531182725" d="-4.3860252456649536E-05" sOffset="25.278463143200909" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="39.957673870697192" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="238" junction="237" length="18.393171155370357" name="Road(238)">
+    <link>
+      <predecessor contactPoint="start" elementId="61" elementType="road" />
+      <successor contactPoint="start" elementId="46" elementType="road" />
+    </link>
+    <type s="0" type="town">
+      <speed max="undefined" unit="km/h" />
+    </type>
+    <planView>
+      <geometry hdg="3.1415926535897931" length="7.948118911623939" s="0" x="25.999999999999989" y="14.000000000000002">
+        <paramPoly3 aU="0" aV="0" bU="7.7933918060946166" bV="8.8817841970012523E-16" cU="0.034575773652579578" cV="-3.9667885516725878" dU="-0.6328307588644444" dV="0.97229995224864219" pRange="normalized" />
+      </geometry>
+      <geometry hdg="2.4422574210734362" length="10.445052243746417" s="7.948118911623939" x="18.804863179117241" y="16.994488599423953">
+        <paramPoly3 aU="0" aV="0" bU="10.134256360928569" bV="-1.9984014443252818E-15" cU="1.5164140986950487" cV="-3.41158318296978" dU="-2.2298583647535812" dV="-0.3235809984513649" pRange="normalized" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="0" b="-5.0634149312722211E-11" c="-8.2586328727667359E-12" d="2.99336922491672E-13" s="0" />
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0" b="0" c="0" d="0" s="0" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="left" />
+      <crossfall a="0" b="3.6171793703126152E-12" c="5.8997646568245276E-13" d="-2.1383895167716223E-14" s="0" side="right" />
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="0" b="0" c="0" d="0" s="0" />
+      <laneSection s="0" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <roadMark color="standard" height="0" laneChange="both" material="" type="none" weight="standard" width="0.15" sOffset="0" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="5" />
+              <successor id="-5" />
+            </link>
+            <width a="3.4993675908766204" b="-0.0098166871369207674" c="-0.0043042256511530369" d="0.00041593852638582368" sOffset="0" />
+            <width a="3.3628252466823234" b="-0.012550291881306836" c="0.0031819888882081019" d="-9.7342080619983282E-05" sOffset="6.9546040476709479" />
+            <width a="3.3695590243149534" b="0.012428525656620821" c="0.0063999471231082758" d="-0.00081704555859101467" sOffset="12.126139809122511" />
+            <width a="3.4926418464784708" b="0.062110481773262394" c="-0.10365151530533752" d="0.048154957566683677" sOffset="17.348665930995725" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="18.393171155370368" />
+          </lane>
+          <lane id="-2" level="false" type="driving">
+            <link>
+              <predecessor id="6" />
+              <successor id="-6" />
+            </link>
+            <width a="3.4996389715478213" b="-0.00381135964070993" c="0.0021761369951879936" d="-0.0011591448959816031" sOffset="0" />
+            <width a="3.4769191168183262" b="-0.016298633936243933" c="-0.0083998018377338" d="0.0014436461077287986" sOffset="2.9805445918589775" />
+            <width a="3.3700954909255252" b="-0.014118644930969282" c="0.0013522725451161391" d="0.00036309545667106687" sOffset="6.9546040476709479" />
+            <width a="3.3603829592738133" b="0.012324714096222962" c="0.0079519442228131055" d="-0.001002566655864838" sOffset="11.081634584747867" />
+            <width a="3.4988277735498121" b="0.033372086866875504" c="-0.031386166487201751" d="0.0074852119693705737" sOffset="16.304160706621083" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="18.393171155370368" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="243" junction="242" length="29.174102114079773" name="Road(243)">
+    <link>
+      <predecessor contactPoint="start" elementId="46" elementType="road" />
+      <successor contactPoint="end" elementId="1" elementType="road" />
+    </link>
+    <type s="0" type="town">
+      <speed max="undefined" unit="km/h" />
+    </type>
+    <planView>
+      <geometry hdg="4.7064718896786628" length="9.8208397196093422" s="0" x="-6.9998774584890544" y="26.041419393245498">
+        <paramPoly3 aU="0" aV="0" bU="9.6908084312989153" bV="5.3290705182007514E-15" cU="0.084933819001676625" cV="-3.8453777719599538" dU="-0.57105236786238933" dV="0.81462667358944874" pRange="normalized" />
+      </geometry>
+      <geometry hdg="4.1343371571857475" length="12.997885705741757" s="9.8208397196093422" x="-10.085040167877365" y="16.854823771975674">
+        <paramPoly3 aU="0" aV="0" bU="12.829732614168321" bV="7.3274719625260332E-15" cU="0.59891509750658045" cV="-3.4262613511239923" dU="-1.0683839926988856" dV="-0.012622152052504276" pRange="normalized" />
+      </geometry>
+      <geometry hdg="3.5673843319777716" length="6.3553766887286747" s="22.818725425351097" x="-19.718769368366065" y="8.3817310283131974">
+        <paramPoly3 aU="0" aV="0" bU="6.3040203207943648" bV="7.7715611723760958E-16" cU="0.21812521143063535" cV="-1.1315661078187929" dU="-0.34959580451974759" dV="-0.14917667041347338" pRange="normalized" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="1.862645149230957E-09" b="-3.1922921602650142E-11" c="-3.2826636594834991E-12" d="7.5013189132545634E-14" s="0" />
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0" b="0" c="0" d="0" s="0" />
+      <crossfall a="0" b="0" c="0" d="0" s="0" side="left" />
+      <crossfall a="-6.6527201440043072E-11" b="1.1401756458502324E-12" c="1.17245319981927E-13" d="-2.6792100181515202E-15" s="0" side="right" />
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="0" b="0" c="0" d="0" s="0" />
+      <laneSection s="0" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <roadMark color="standard" height="0" laneChange="both" material="" type="none" weight="standard" width="0.15" sOffset="0" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="3" />
+              <successor id="3" />
+            </link>
+            <width a="3.4996459340708514" b="-0.00623470646553732" c="-0.0017691673379062803" d="0.00011025029433375588" sOffset="0" />
+            <width a="3.3647184433466966" b="-0.0069687325438008534" c="0.001068125123285807" d="-1.9585544550480208E-05" sOffset="10.820677081589482" />
+            <width a="3.37422914913795" b="0.0072110859822284443" c="0.0020408171465169812" d="-0.00014737294490473342" sOffset="19.819213339410698" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="29.174102114079787" />
+          </lane>
+          <lane id="-2" level="false" type="driving">
+            <link>
+              <predecessor id="4" />
+              <successor id="4" />
+            </link>
+            <width a="3.5003396051060158" b="-0.0057318348641206326" c="-0.0017433486803812186" d="0.00013231007910848345" sOffset="0" />
+            <width a="3.4215316010062993" b="-0.012651935677933367" c="-0.00097289750378385439" d="0.00018067273370151355" sOffset="6.8745878037265413" />
+            <width a="3.3498887576915379" b="-0.0050147661549971986" c="0.00067685226715561374" d="7.9670271341222712E-05" sOffset="12.820351805549752" />
+            <width a="3.3613641942459833" b="0.0085275232103513357" c="0.002609547259118774" d="-0.00021166734281909366" sOffset="18.81937597743056" />
+            <width a="3.4903586778099807" b="0.03280310368402075" c="-0.025404072941413836" d="0.00573320545797264" sOffset="27.055643217836895" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="29.174102114079787" />
+          </lane>
+          <lane id="-3" level="false" type="driving">
+            <link>
+              <predecessor id="5" />
+              <successor id="5" />
+            </link>
+            <width a="3.49941756420359" b="-0.0014273392324720704" c="0.0030677605104866435" d="-0.000873424550951021" sOffset="0" />
+            <width a="3.4882034283414951" b="-0.008840323108330472" c="-0.0028697713923405855" d="0.00024450478202047777" sOffset="3.9283358878437387" />
+            <width a="3.3598787472810825" b="-0.011116351452306147" c="0.0015040824521083628" d="3.4776516109076809E-05" sOffset="11.820514443569616" />
+            <width a="3.3548289062104812" b="0.0090051745434786921" c="0.0039336661089758914" d="-0.00036090539810259312" sOffset="17.819538615450426" />
+            <width a="3.4880700311260115" b="0.017052278606060803" c="-0.006481669132126203" d="0.00072790262350219724" sOffset="24.937184321594" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="29.174102114079787" />
+          </lane>
+          <lane id="-4" level="false" type="driving">
+            <link>
+              <predecessor id="6" />
+              <successor id="6" />
+            </link>
+            <width a="3.4997213976906014" b="-0.02238736903706514" c="-0.037872355034381466" d="0.01535161617001316" sOffset="0" />
+            <width a="3.4557488450792491" b="-0.0174518810961932" c="-0.0051174963255113627" d="0.0014458394129344279" sOffset="0.98208397196093467" />
+            <width a="3.3968861214597652" b="-0.0049776764785407308" c="0.0025308676073737824" d="-0.00028516538410797588" sOffset="3.9283358878437387" />
+            <width a="3.3970868896330675" b="-0.0071540425973156139" c="-0.0061935035899426862" d="0.0010982160917087653" sOffset="9.8208397196093458" />
+            <width a="3.3396630888358168" b="-0.00399678584949495" c="0.0051042039460207148" d="-0.00062845413449042159" sOffset="13.820189167529886" />
+            <width a="3.365117803071799" b="0.026696870302743935" c="0.0072338201340459386" d="-0.0059965785355373539" sOffset="17.819538615450426" />
+            <width a="3.3930481455890593" b="0.00772609104332059" c="0.00063570001321906614" d="-0.00038816263047135481" sOffset="18.81937597743056" />
+            <width a="3.4114668099948311" b="0.00076302271964014514" c="-0.0035703611591898993" d="0.00064574200679796479" sOffset="21.81888806337097" />
+            <width a="3.3994232396407025" b="0.00934789994628338" c="0.014422720176272169" d="-0.0034584300392210224" sOffset="25.996413769715446" />
+            <width a="3.4510730935996161" b="0.0477856923620271" c="0.020253182373044559" d="-0.019990604277931694" sOffset="28.114872665958341" />
+            <height inner="0" outer="0" sOffset="0" />
+            <height inner="0" outer="0" sOffset="29.174102114079787" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <junction id="166" name="Junction(166)">
+    <connection connectingRoad="167" contactPoint="start" id="0" incomingRoad="1">
+      <laneLink from="-1" to="-1" />
+      <laneLink from="-2" to="-2" />
+      <laneLink from="-3" to="-3" />
+      <laneLink from="-4" to="-4" />
+      <laneLink from="-5" to="-5" />
+      <laneLink from="-6" to="-6" />
+      <laneLink from="-7" to="-7" />
+    </connection>
+  </junction>
+  <junction id="175" name="Junction(175)">
+    <connection connectingRoad="176" contactPoint="start" id="0" incomingRoad="61">
+      <laneLink from="1" to="-1" />
+      <laneLink from="2" to="-2" />
+      <laneLink from="3" to="-3" />
+      <laneLink from="4" to="-4" />
+      <laneLink from="5" to="-5" />
+      <laneLink from="6" to="-6" />
+    </connection>
+  </junction>
+  <junction id="193" name="Junction(193)">
+    <connection connectingRoad="194" contactPoint="start" id="0" incomingRoad="46">
+      <laneLink from="1" to="-1" />
+      <laneLink from="2" to="-2" />
+      <laneLink from="3" to="-3" />
+      <laneLink from="4" to="-4" />
+      <laneLink from="5" to="-5" />
+      <laneLink from="6" to="-6" />
+    </connection>
+  </junction>
+  <junction id="202" name="Junction(202)">
+    <connection connectingRoad="203" contactPoint="start" id="0" incomingRoad="31">
+      <laneLink from="-1" to="-1" />
+      <laneLink from="-2" to="-2" />
+      <laneLink from="-3" to="-3" />
+      <laneLink from="-4" to="-4" />
+      <laneLink from="-5" to="-5" />
+      <laneLink from="-6" to="-6" />
+    </connection>
+  </junction>
+  <junction id="211" name="Junction(211)">
+    <connection connectingRoad="212" contactPoint="start" id="0" incomingRoad="1">
+      <laneLink from="-1" to="-1" />
+      <laneLink from="-2" to="-2" />
+      <laneLink from="-3" to="-3" />
+      <laneLink from="-4" to="-4" />
+    </connection>
+  </junction>
+  <junction id="218" name="Junction(218)">
+    <connection connectingRoad="219" contactPoint="start" id="0" incomingRoad="1">
+      <laneLink from="-5" to="-1" />
+      <laneLink from="-6" to="-2" />
+    </connection>
+  </junction>
+  <junction id="223" name="Junction(223)">
+    <connection connectingRoad="224" contactPoint="start" id="0" incomingRoad="31">
+      <laneLink from="-3" to="-1" />
+      <laneLink from="-4" to="-2" />
+      <laneLink from="-5" to="-3" />
+      <laneLink from="-6" to="-4" />
+    </connection>
+  </junction>
+  <junction id="230" name="Junction(230)">
+    <connection connectingRoad="231" contactPoint="start" id="0" incomingRoad="61">
+      <laneLink from="1" to="-1" />
+      <laneLink from="2" to="-2" />
+      <laneLink from="3" to="-3" />
+      <laneLink from="4" to="-4" />
+    </connection>
+  </junction>
+  <junction id="237" name="Junction(237)">
+    <connection connectingRoad="238" contactPoint="start" id="0" incomingRoad="61">
+      <laneLink from="5" to="-1" />
+      <laneLink from="6" to="-2" />
+    </connection>
+  </junction>
+  <junction id="242" name="Junction(242)">
+    <connection connectingRoad="243" contactPoint="start" id="0" incomingRoad="46">
+      <laneLink from="3" to="-1" />
+      <laneLink from="4" to="-2" />
+      <laneLink from="5" to="-3" />
+      <laneLink from="6" to="-4" />
+    </connection>
+  </junction>
+</OpenDRIVE>

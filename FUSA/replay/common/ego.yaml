@@ -1,0 +1,5 @@
+alias:
+  ego: /mcu/vehicle_processing
+field_alias:
+  vel: vehicleSpd
+

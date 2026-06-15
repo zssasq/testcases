@@ -1,0 +1,85 @@
+{
+    "scenario_info": {
+        "caseID": "CNOP_115",
+        "caseName": "",
+        "caseDescription": "",
+        "author": "HIL",
+        "default_running_time": 60,
+        "engine": "AISIM"
+    },
+    "map_config": {
+        "map_id": "3",
+        "map_init_utm_x": 1.23456,
+        "map_init_utm_y": 4.53212,
+        "map_init_zone": 49,
+        "map_file": "/home/stit21/ws/scenario-editor/odr/wuhan_straight_0311.xodr",
+        "navi_route": "city_chechengWestRoad"
+    },
+    "entities": [
+        {
+            "name": "ego",
+            "position_type": "WorldPosition",
+            "initialVelocity": 16.67,
+            "destinationX": 0,
+            "destinationY": 0,
+            "type": "Car",
+            "init_state": "CNOP",
+            "cruise_speed_mps": 22.22,
+            "position": {
+                "initialX": "-1274.937",
+                "initialY": "-2007.413",
+                "initialZ": "0",
+                "initialYaw": "0.942"
+            }
+        },
+        {
+            "name": "Car",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 16.67,
+            "position": {
+                "initialX": "-1245.68",
+                "initialY": " -1966.86",
+                "initialZ": "0",
+                "initialYaw": "0.95"
+            }
+        },
+        {
+            "name": "Car2",
+            "type": "Car",
+            "position_type": "WorldPosition",
+            "initialVelocity": 11.11,
+            "position": {
+                "initialX": "-1257.39",
+                "initialY": "-1983.09",
+                "initialZ": "0",
+                "initialYaw": "0.95"
+            }
+        }
+    ],
+    "ego_init_condition": [],
+    "action_table": [
+        {
+            "owner": "Car2",
+            "mode": "LaneChange",
+            "action_details": {
+                "action_type": "LaneChange",
+                "action_template": "lane_change.j2",
+                "parameters": {
+                    "entityRef": "Car2",
+                    "lane_change_dir": 1,
+                    "duration": 3
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "SimulationTime",
+                "trigger_template": "trigger_simTime.j2",
+                "parameters": {
+                    "start_time": 15,
+                    "rule": "greaterThan"
+                }
+            }
+        }
+    ],
+    "evaluation_rule": []
+}

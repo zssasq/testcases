@@ -1,0 +1,300 @@
+<?xml version="1.0"?>
+<OpenSCENARIO>
+  <FileHeader revMajor="1" revMinor="0" date="2020-03-24T12:00:00"
+    description="CARLA:CCRH-FCW-100%-80kph" author="" />
+  <ParameterDeclarations>
+    <!-- agent=agent_constant_spd_set(world,[-360,12.55,0],80) -->
+    <ParameterDeclaration name="map_name" parameterType="string" value="Town06" />
+    <ParameterDeclaration name="ego_speed" parameterType="double" value="22.22222 " />
+    <ParameterDeclaration name="ego_start_x" parameterType="double" value="50" />
+    <ParameterDeclaration name="ego_start_y" parameterType="double" value="244.6" />
+    <ParameterDeclaration name="ego_start_h" parameterType="double" value="0" />
+
+    <ParameterDeclaration name="tar_speed" parameterType="double" value="22.2222" />
+    <ParameterDeclaration name="tar_start_x" parameterType="double" value="200" />
+    <ParameterDeclaration name="tar_start_y" parameterType="double" value="244.6" />
+    <ParameterDeclaration name="tar_start_h" parameterType="double" value="0" />
+
+    <ParameterDeclaration name="collision_x" parameterType="double" value="560" />
+    <ParameterDeclaration name="collision_y" parameterType="double" value="244.6" />
+
+    <ParameterDeclaration name="act1_x" parameterType="double" value="562.5" />
+    <ParameterDeclaration name="act1_y" parameterType="double" value="244.6" />
+    <ParameterDeclaration name="para_B" parameterType="double" value="49.0" />
+
+    <ParameterDeclaration name="ego_des_x" parameterType="double" value="590" />
+    <ParameterDeclaration name="ego_des_y" parameterType="double" value="244.6" />
+    <ParameterDeclaration name="ego_des_z" parameterType="double" value="0" />
+
+    <ParameterDeclaration name="trigger_s" parameterType="double" value="135" />
+  </ParameterDeclarations>
+  <CatalogLocations>
+    <VehicleCatalog>
+      <Directory path="./catalogs" />
+    </VehicleCatalog>
+    <PedestrianCatalog>
+      <Directory path="./catalogs" />
+    </PedestrianCatalog>
+    <EnvironmentCatalog>
+      <Directory path="./catalogs" />
+    </EnvironmentCatalog>
+  </CatalogLocations>
+  <RoadNetwork>
+    <LogicFile filepath="Town06" />
+    <SceneGraphFile filepath="" />
+  </RoadNetwork>
+  <Entities>
+    <ScenarioObject name="hero">
+      <CatalogReference catalogName="VehicleCatalog" entryName="vehicle.lincoln.mkz_2017" />
+    </ScenarioObject>
+    <ScenarioObject name="act1">
+      <CatalogReference catalogName="VehicleCatalog" entryName="vehicle.audi.etron" />
+    </ScenarioObject>
+    <ScenarioObject name="adversary">
+      <CatalogReference catalogName="VehicleCatalog" entryName="vehicle.audi.etron" />
+    </ScenarioObject>
+  </Entities>
+  <Storyboard>
+    <Init>
+      <Actions>
+        <GlobalAction>
+          <EnvironmentAction>
+            <CatalogReference catalogName="EnvironmentCatalog" entryName="ClearDay" />
+          </EnvironmentAction>
+        </GlobalAction>
+        <Private entityRef="hero">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="$ego_start_x" y="$ego_start_y" z="5" h="$ego_start_h" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+          <PrivateAction>
+            <LongitudinalAction>
+              <SpeedAction>
+                <SpeedActionDynamics dynamicsShape="step" dynamicsDimension="time" value="0.0" />
+                <SpeedActionTarget>
+                  <AbsoluteTargetSpeed value="$ego_speed" />
+                </SpeedActionTarget>
+              </SpeedAction>
+            </LongitudinalAction>
+          </PrivateAction>
+          <PrivateAction>
+            <ControllerAction>
+              <AssignControllerAction>
+                <Controller name="HeroAgent">
+                  <Properties>
+                    <Property name="module" value="npc_vehicle_control"/>
+                  </Properties>
+                </Controller>
+              </AssignControllerAction>
+              <OverrideControllerValueAction>
+                <Throttle value="0" active="false"/>
+                <Brake value="0" active="false"/>
+                <Clutch value="0" active="false"/>
+                <ParkingBrake value="0" active="false"/>
+                <SteeringWheel value="0" active="false"/>
+                <Gear number="0" active="false"/>
+              </OverrideControllerValueAction>
+            </ControllerAction>
+          </PrivateAction>
+        </Private>
+        <Private entityRef="act1">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="$act1_x" y="$act1_y" z="0.2" h="$ego_start_h" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+        </Private>
+        <Private entityRef="adversary">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="$tar_start_x" y="$tar_start_y" z="12" h="$tar_start_h" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+          <PrivateAction>
+            <LongitudinalAction>
+              <SpeedAction>
+                <SpeedActionDynamics dynamicsShape="step" dynamicsDimension="time" value="0.0" />
+                <SpeedActionTarget>
+                  <AbsoluteTargetSpeed value="0" />
+                </SpeedActionTarget>
+              </SpeedAction>
+            </LongitudinalAction>
+          </PrivateAction>
+          <!-- <PrivateAction>
+            <ControllerAction>
+              <AssignControllerAction>
+                <Controller name="AdversaryAgent">
+                  <Properties>
+                    <Property name="module" value="external_control"/>
+                  </Properties>
+                </Controller>
+              </AssignControllerAction>
+              <OverrideControllerValueAction>
+                <Throttle value="0.0" active="false"/>
+                <Brake value="0" active="false"/>
+                <Clutch value="0" active="false"/>
+                <ParkingBrake value="0" active="false"/>
+                <SteeringWheel value="0" active="false"/>
+                <Gear number="0" active="false"/>
+              </OverrideControllerValueAction>
+            </ControllerAction>
+          </PrivateAction> -->
+        </Private>
+      </Actions>
+    </Init>
+    <Story name="AEBCase">
+      <Act name="Behavior">
+        <ManeuverGroup maximumExecutionCount="1" name="ManeuverSequence">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="adversary" />
+          </Actors>
+          <Maneuver name="PedestrianCrossingManeuver">
+            <Event name="PedestrianStartsWalking" priority="overwrite">
+              <Action name="PedestrianStartsWalking">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="step" value="1000" dynamicsDimension="distance" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$tar_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="StartCondition" delay="0" conditionEdge="rising">
+                    <ByEntityCondition>
+                      <TriggeringEntities triggeringEntitiesRule="any">
+                        <EntityRef entityRef="hero" />
+                      </TriggeringEntities>
+                      <EntityCondition>
+                        <DistanceCondition value="$trigger_s" alongRoute="false" freespace="false" rule="lessThan">
+                          <Position>
+                            <WorldPosition x="$tar_start_x" y="$tar_start_y" />
+                          </Position>
+                        </DistanceCondition>
+                        <!-- <SpeedCondition value="10" rule="greaterThan"/> -->
+                      </EntityCondition>
+                    </ByEntityCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+            <Event name="PedestrianConstantSpeed" priority="overwrite">
+              <Action name="PedestrianConstantSpeed">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="step" value="100" dynamicsDimension="distance" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$tar_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="AfterPedestrianWalks" delay="0" conditionEdge="rising">
+                    <ByValueCondition>
+                      <StoryboardElementStateCondition storyboardElementType="action"
+                        storyboardElementRef="PedestrianStartsWalking" state="completeState" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+            <Event name="AdversaryChangesLane" priority="overwrite">
+              <Action name="AdversaryChangesLane">
+                <PrivateAction>
+                  <LateralAction>
+                    <LaneChangeAction>
+                      <LaneChangeActionDynamics dynamicsShape="linear" value="$para_B" dynamicsDimension="distance"/>
+                      <LaneChangeTarget>
+                        <RelativeTargetLane entityRef="adversary" value="1"/>
+                      </LaneChangeTarget>
+                    </LaneChangeAction>
+                  </LateralAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="StartLaneChange" delay="0" conditionEdge="rising">
+                    <ByEntityCondition>
+                      <TriggeringEntities triggeringEntitiesRule="any">
+                        <EntityRef entityRef="adversary" />
+                      </TriggeringEntities>
+                      <EntityCondition>
+                        <DistanceCondition value="$para_B" alongRoute="false" freespace="false" rule="lessThan">
+                          <Position>
+                            <WorldPosition x="$collision_x" y="$collision_y" />
+                          </Position>
+                        </DistanceCondition>
+                      </EntityCondition>
+                    </ByEntityCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="OverallStartCondition" delay="0" conditionEdge="rising">
+              <ByEntityCondition>
+                <TriggeringEntities triggeringEntitiesRule="any">
+                  <EntityRef entityRef="hero" />
+                </TriggeringEntities>
+                <EntityCondition>
+                  <TraveledDistanceCondition value="1.0" />
+                </EntityCondition>
+              </ByEntityCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="EndCondition" delay="0" conditionEdge="rising">
+              <ByEntityCondition>
+                <TriggeringEntities triggeringEntitiesRule="any">
+                  <EntityRef entityRef="hero" />
+                </TriggeringEntities>
+                <EntityCondition>
+                  <TraveledDistanceCondition value="2000.0" />
+                </EntityCondition>
+              </ByEntityCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+    </Story>
+    <StopTrigger>
+      <ConditionGroup>
+        <!-- <Condition name="criteria_CollisionTest" delay="0" conditionEdge="rising">
+          <ByValueCondition>
+            <ParameterCondition parameterRef="" value="" rule="lessThan"/>
+          </ByValueCondition>
+        </Condition> -->
+        <Condition name="criteria_RunningStopTest" delay="2" conditionEdge="rising">
+          <ByValueCondition>
+            <SimulationTimeCondition value="200" rule="greaterThan"/>
+         </ByValueCondition>
+        </Condition>
+        <!-- <Condition name="criteria_RunningStopTest" delay="0" conditionEdge="rising">
+          <ByValueCondition>
+            <ParameterCondition parameterRef="" value="" rule="lessThan" />
+          </ByValueCondition>
+        </Condition> -->
+      </ConditionGroup>
+    </StopTrigger>
+  </Storyboard>
+</OpenSCENARIO>

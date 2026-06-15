@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OpenSCENARIO>
+	<FileHeader author="hil-team_HIL" date="2025-07-15T00:00:00" description="aiSim generated: junction_1016 scenario with 1 vehicle(s) and 1 pedestrian(s)" revMajor="1" revMinor="10"/>
+	<ParameterDeclarations/>
+	<CatalogLocations/>
+	<RoadNetwork>
+		<AiSimMap name="junction_1016"/>
+	</RoadNetwork>
+	<Entities>
+		<ScenarioObject name="ego">
+			<Vehicle name="car" vehicleCategory="car">
+				<BoundingBox>
+					<Center x="0.000000" y="0.000000" z="0.000000"/>
+					<Dimensions width="0.000000" length="0.000000" height="0.000000"/>
+				</BoundingBox>
+				<Performance maxAcceleration="0.000000" maxDeceleration="0.000000" maxSpeed="0.000000"/>
+				<Axles>
+					<FrontAxle maxSteering="0.000000" positionX="0.000000" positionZ="0.000000" trackWidth="0.000000" wheelDiameter="0.000000"/>
+					<RearAxle maxSteering="0.000000" positionX="0.000000" positionZ="0.000000" trackWidth="0.000000" wheelDiameter="0.000000"/>
+				</Axles>
+				<Properties>
+					<Property name="color" value="WhiteSolid"/>
+					<Property name="type" value="Citroen C4"/>
+				</Properties>
+			</Vehicle>
+		</ScenarioObject>
+		<ScenarioObject name="electricbike">
+			<Pedestrian name="pedestrian" pedestrianCategory="pedestrian" mass="0.000000" model3d="A005_MaleKidAsianWinter">
+				<BoundingBox>
+					<Center x="0.000000" y="0.000000" z="0.000000"/>
+					<Dimensions width="0.000000" length="0.000000" height="0.000000"/>
+				</BoundingBox>
+				<Properties/>
+			</Pedestrian>
+		</ScenarioObject>
+	</Entities>
+	<Storyboard>
+		<Init>
+			<Actions>
+				<Private entityRef="ego">
+					<PrivateAction>
+						<LongitudinalAction>
+							<SpeedAction>
+								<SpeedActionDynamics dynamicsDimension="time" dynamicsShape="linear" value="0.000000"/>
+								<SpeedActionTarget>
+									<AbsoluteTargetSpeed value="4.08"/>
+								</SpeedActionTarget>
+							</SpeedAction>
+						</LongitudinalAction>
+					</PrivateAction>
+					<PrivateAction>
+						<TeleportAction>
+							<Position>
+								<WorldPosition x="-40.963264" y="-19.134872" z="0.000000" h="0.000000" p="0.000000" r="0.000000"/>
+							</Position>
+						</TeleportAction>
+					</PrivateAction>
+				</Private>
+				<Private entityRef="electricbike">
+					<PrivateAction>
+						<LongitudinalAction>
+							<SpeedAction>
+								<SpeedActionDynamics dynamicsDimension="time" dynamicsShape="linear" value="0.000000"/>
+								<SpeedActionTarget>
+									<AbsoluteTargetSpeed value="1.389"/>
+								</SpeedActionTarget>
+							</SpeedAction>
+						</LongitudinalAction>
+					</PrivateAction>
+					<PrivateAction>
+						<TeleportAction>
+							<Position>
+								<WorldPosition x="5.323106" y="-33.677383" z="0.000000" h="1.588000" p="0.000000" r="0.000000"/>
+							</Position>
+						</TeleportAction>
+					</PrivateAction>
+				</Private>
+			</Actions>
+		</Init>
+		<Story name="Story">
+			<Act name="Act">
+				<ManeuverGroup name="ManeuverGroup" maximumExecutionCount="1">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="electricbike"/>
+					</Actors>
+					<Maneuver name="Maneuver">
+						<Event name="Event" priority="override">
+							<Action name="Action">
+								<PrivateAction>
+									<RoutingAction>
+										<AcquirePositionAction>
+											<Position>
+												<WorldPosition x="4.724400" y="25.961533" z="0.000000" h="0.000000" p="0.000000" r="0.000000"/>
+											</Position>
+										</AcquirePositionAction>
+									</RoutingAction>
+								</PrivateAction>
+							</Action>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="" delay="0.000000" conditionEdge="none">
+							<ByValueCondition>
+								<SimulationTimeCondition value="0.000000" rule="greaterThan"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+			</Act>
+		</Story>
+		<StopTrigger>
+			<ConditionGroup>
+				<Condition name="StoryStop" delay="0.000000" conditionEdge="rising">
+					<ByValueCondition>
+						<SimulationTimeCondition value="60.000000" rule="greaterThan"/>
+					</ByValueCondition>
+				</Condition>
+			</ConditionGroup>
+		</StopTrigger>
+	</Storyboard>
+</OpenSCENARIO>
+

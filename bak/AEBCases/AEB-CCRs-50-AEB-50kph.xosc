@@ -1,0 +1,191 @@
+<?xml version="1.0"?>
+<OpenSCENARIO>
+  <FileHeader revMajor="1" revMinor="0" date="2020-03-24T12:00:00"
+    description="CARLA:AEB-CCRs-50-AEB-50kph" author="" />
+  <ParameterDeclarations>
+    <ParameterDeclaration name="map_name" parameterType="string" value="junction_1016" />
+    <ParameterDeclaration name="ego_speed" parameterType="double" value="13.88888" />
+    <ParameterDeclaration name="ego_start_x" parameterType="double" value="-100" />
+    <ParameterDeclaration name="ego_start_y" parameterType="double" value="12.25" />
+    <ParameterDeclaration name="ego_start_z" parameterType="double" value="0.2" />
+    <ParameterDeclaration name="ego_start_h" parameterType="double" value="0" />
+
+    <ParameterDeclaration name="tar_speed" parameterType="double" value="0" />
+    <ParameterDeclaration name="tar_start_x" parameterType="double" value="50" />
+    <ParameterDeclaration name="tar_start_y" parameterType="double" value="11" />
+    <ParameterDeclaration name="tar_start_z" parameterType="double" value="0.2" />
+    <ParameterDeclaration name="tar_start_h" parameterType="double" value="0" />
+    <ParameterDeclaration name="tar_lane_offset" parameterType="double" value="0" />
+
+    <!-- <ParameterDeclaration name="collision_x" parameterType="double" value="50" />
+    <ParameterDeclaration name="collision_y" parameterType="double" value="12.25" /> -->
+
+    <ParameterDeclaration name="ego_des_x" parameterType="double" value="400" />
+    <ParameterDeclaration name="ego_des_y" parameterType="double" value="12.25" />
+    <ParameterDeclaration name="ego_des_z" parameterType="double" value="0" />
+
+
+  </ParameterDeclarations>
+  <CatalogLocations>
+    <VehicleCatalog>
+      <Directory path="./catalogs" />
+    </VehicleCatalog>
+    <PedestrianCatalog>
+      <Directory path="./catalogs" />
+    </PedestrianCatalog>
+    <EnvironmentCatalog>
+      <Directory path="./catalogs" />
+    </EnvironmentCatalog>
+  </CatalogLocations>
+  <RoadNetwork>
+    <LogicFile filepath="./catalogs/junction_1016.xodr" />
+    <SceneGraphFile filepath="" />
+  </RoadNetwork>
+  <Entities>
+    <ScenarioObject name="hero">
+      <CatalogReference catalogName="VehicleCatalog" entryName="vehicle.lincoln.mkz_2017" />
+    </ScenarioObject>
+    <ScenarioObject name="adversary">
+      <CatalogReference catalogName="VehicleCatalog" entryName="vehicle.audi.etron" />
+    </ScenarioObject>
+  </Entities>
+  <Storyboard>
+    <Init>
+      <Actions>
+        <GlobalAction>
+          <EnvironmentAction>
+            <CatalogReference catalogName="EnvironmentCatalog" entryName="ClearDay" />
+          </EnvironmentAction>
+        </GlobalAction>
+        <Private entityRef="hero">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="$ego_start_x" y="$ego_start_y" z="$ego_start_z" h="$ego_start_h" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+          <PrivateAction>
+            <LongitudinalAction>
+              <SpeedAction>
+                <SpeedActionDynamics dynamicsShape="step" dynamicsDimension="time" value="0.0" />
+                <SpeedActionTarget>
+                  <AbsoluteTargetSpeed value="$ego_speed" />
+                </SpeedActionTarget>
+              </SpeedAction>
+            </LongitudinalAction>
+          </PrivateAction>
+          <PrivateAction>
+            <ControllerAction>
+              <AssignControllerAction>
+                <Controller name="HeroAgent">
+                  <Properties>
+                    <Property name="module" value="external_control"/>
+                  </Properties>
+                </Controller>
+              </AssignControllerAction>
+              <OverrideControllerValueAction>
+                <Throttle value="0" active="false"/>
+                <Brake value="0" active="false"/>
+                <Clutch value="0" active="false"/>
+                <ParkingBrake value="0" active="false"/>
+                <SteeringWheel value="0" active="false"/>
+                <Gear number="0" active="false"/>
+              </OverrideControllerValueAction>
+            </ControllerAction>
+          </PrivateAction>
+        </Private>
+        <Private entityRef="adversary">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="$tar_start_x" y="$tar_start_y" z="$tar_start_z" h="$tar_start_h" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+          <PrivateAction>
+            <LongitudinalAction>
+              <SpeedAction>
+                <SpeedActionDynamics dynamicsShape="step" dynamicsDimension="time" value="0.0" />
+                <SpeedActionTarget>
+                  <AbsoluteTargetSpeed value="$tar_speed" />
+                </SpeedActionTarget>
+              </SpeedAction>
+            </LongitudinalAction>
+          </PrivateAction>
+          <PrivateAction>
+            <ControllerAction>
+              <AssignControllerAction>
+                <Controller name="AdversaryAgent">
+                  <Properties>
+                    <Property name="module" value="npc_vehicle_control"/>
+                  </Properties>
+                </Controller>
+              </AssignControllerAction>
+              <OverrideControllerValueAction>
+                <Throttle value="0.0" active="false"/>
+                <Brake value="0" active="false"/>
+                <Clutch value="0" active="false"/>
+                <ParkingBrake value="0" active="false"/>
+                <SteeringWheel value="0" active="false"/>
+                <Gear number="0" active="false"/>
+              </OverrideControllerValueAction>
+            </ControllerAction>
+          </PrivateAction>
+        </Private>
+      </Actions>
+    </Init>
+    <Story name="AEBCase">
+      <Act name="Behavior">
+        <ManeuverGroup maximumExecutionCount="1" name="ManeuverSequence">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="adversary" />
+          </Actors>
+          <Maneuver name="PedestrianCrossingManeuver">
+            <Event name="PedestrianStartsWalking" priority="overwrite">
+              <Action name="LaneOffset">
+                <PrivateAction>
+                  <LateralAction>
+                    <LaneOffsetAction continuous="true">
+                      <LaneOffsetActionDynamics dynamicsShape="step" />
+                      <LaneOffsetTarget>
+                        <AbsoluteTargetLaneOffset value="$tar_lane_offset"/>
+                      </LaneOffsetTarget>
+                    </LaneOffsetAction>
+                  </LateralAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="start_condition" delay="2" conditionEdge="rising">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0" rule="greaterThan"/>
+                  </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="start_condition" delay="2" conditionEdge="rising">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan"/>
+            </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+      </Act>
+    </Story>
+    <StopTrigger>
+      <ConditionGroup>
+        <Condition name="criteria_RunningStopTest" delay="2" conditionEdge="rising">
+          <ByValueCondition>
+            <SimulationTimeCondition value="100" rule="greaterThan"/>
+         </ByValueCondition>
+        </Condition>
+      </ConditionGroup>
+    </StopTrigger>
+  </Storyboard>
+</OpenSCENARIO>
